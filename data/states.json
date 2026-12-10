@@ -1,0 +1,1674 @@
+[
+  {
+    "n": 1,
+    "state": "Alabama",
+    "found": false,
+    "source_url": "https://www.alabamalegalhelp.org/resource/the-protection-hearing",
+    "source_title": "",
+    "publisher": "",
+    "publisher_type": "legal aid",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [],
+    "quote": "",
+    "notes": "Nothing found that names texts, screenshots or phones as evidence. The Alabama Judicial Branch sites (judicial.alabama.gov, alacourt.gov) and the State Law Library's self-representation guide give no hearing-evidence advice beyond having documents organized. The guide's linked Access to Justice 'Get Ready for Court' PDF returned 'not found'. Near miss: AlabamaLegalHelp.org's 'The Protection Hearing' (Legal Services Alabama) only says to bring witnesses and a list of belongings, nothing on texts. Searches tried: 'Alabama courts self-help text messages evidence'; 'site:alacourt.gov text messages'; 'alabamalegalhelp.org text messages evidence court hearing screenshots'; 'Alabama protection from abuse hearing evidence text messages screenshots self-represented'; 'site:alabamalegalhelp.org evidence text messages'; 'site:judicial.alabama.gov self-help evidence hearing'; 'Alabama Access to Justice Commission \"Get Ready for Court\" evidence text messages'; 'Legal Services Alabama going to court tips evidence text messages pictures phone'. Uncertain: search engines index few AlabamaLegalHelp.org pages, so an article there could have been missed. Second pass (2026-11-30), still nothing naming texts: county circuit court protection-from-abuse pages (Marshall and Colbert, on alacourt.gov) say evidence such as pictures, witnesses and police reports may be brought to the hearing and that the judge may allow notes or photos to help witnesses remember; Mobile County Circuit Court's divorce and pendente lite pretrial orders require exhibits to be pre-marked and uploaded to the AlaFile e-filing system at least 3 business days before trial or risk exclusion, but do not mention texts as evidence; a Russell County small claims packet says to gather papers, receipts and photographs. The Alabama State Bar's 'Family Law Trial and Evidence Practice Pointers' discusses authenticating electronic messages but is written for lawyers, not self-help.",
+    "other_sources": [],
+    "searches": [
+      "Alabama courts self-help text messages evidence",
+      "site:alacourt.gov text messages",
+      "alabamalegalhelp.org text messages evidence court hearing screenshots",
+      "Alabama protection from abuse hearing evidence text messages screenshots self-represented",
+      "site:alabamalegalhelp.org evidence text messages",
+      "site:judicial.alabama.gov self-help evidence hearing",
+      "Alabama Access to Justice Commission \"Get Ready for Court\" evidence text messages",
+      "Legal Services Alabama going to court tips evidence text messages pictures phone",
+      "\"text messages\" evidence court hearing (allowed: alabamalegalhelp.org, judicial.alabama.gov, alacourt.gov, alabamaatj.org)",
+      "Alabama small claims or protection from abuse \"what to bring\" court evidence texts screenshots phone self-represented guide",
+      "Alabama legal help \"text messages\" court evidence print copies judge",
+      "small claims OR custody OR divorce hearing evidence bring copies texts emails phone (allowed: alabamalegalhelp.org, legalservicesalabama.org, alabamaatj.org, alacourt.gov)"
+    ]
+  },
+  {
+    "n": 2,
+    "state": "Alaska",
+    "found": true,
+    "source_url": "https://courts.alaska.gov/shc/family/prepare-exhibit.htm",
+    "source_title": "Prepare Exhibits - Self-Help: Family Law - Alaska Court System",
+    "publisher": "Alaska Court System (Family Law Self-Help Center)",
+    "publisher_type": "court",
+    "case_type": "family/custody",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the other side",
+      "copies for the judge",
+      "exhibit labels"
+    ],
+    "quote": "Some examples are bank statements or printed copies of text messages.",
+    "notes": "Names printed copies of text messages as an example exhibit. The copy, sticker and labeling rules are general exhibit advice on the same page: make 4 copies (original for court, one for the other side by the deadline, one for the judge, one for witnesses), and label each exhibit with colored court stickers (numbers for plaintiffs, letters for defendants). Exhibits must be exchanged with the other side by a deadline the judge sets. Says to ask the judge ahead of time what to do if you want to use audio or video recordings or if the hearing is by Zoom or phone. Says the judge does not consider an exhibit unless it is admitted at the hearing; the linked 'Admit Exhibit into Evidence' page explains asking a witness what an item is and how they know, but never mentions texts. Nothing on screenshots or bringing the phone. No separate texts page found on Alaska Legal Services' site.",
+    "other_sources": [],
+    "searches": [
+      "site:courts.alaska.gov text messages evidence",
+      "Alaska court self-help center family law exhibits text messages screenshots",
+      "alaskalawhelp.org text messages evidence screenshots court"
+    ]
+  },
+  {
+    "n": 3,
+    "state": "Arizona",
+    "found": true,
+    "source_url": "https://azcourthelp.org/browse-by-topic/courthouse-expectations/1438-cellphones",
+    "source_title": "Cellphones and Recordings",
+    "publisher": "AZCourtHelp.org (Arizona Bar Foundation, with the support of the Arizona Supreme Court)",
+    "publisher_type": "legal aid",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies"
+    ],
+    "quote": "Text messages that are going to be used as evidence need to be either printed out or placed onto a USB drive.",
+    "notes": "Statewide court-help site: its About page says it was created as an initiative of the Arizona Supreme Court's strategic plan and is administered by the Arizona Bar Foundation, so it is listed as legal aid rather than a court page. Only a one-line mention: texts must be printed or put on a USB drive, and phones and recording devices may not be used in a courthouse unless the court approved it. No statewide page on azcourts.gov itself was found that names texts. A local court guide (Marana Municipal Court, below) says more: the court cannot consider evidence shown on your phone, so print it or put it on a USB drive; make 3 copies of paper exhibits; bring more than 10 exhibits to the courthouse at least 2 business days before the hearing; arrive 15 minutes early to have exhibits marked. Uncertain (search results only, not opened): Maricopa County Superior Court has self-represented people upload exhibits to an online evidence portal (Case Center) unless they opt out.",
+    "other_sources": [
+      {
+        "url": "https://www.maranaaz.gov/files/assets/cityofmarana/v/3/municipal-court/documents/20250721-oop-self-represented-heariing-guide.pdf",
+        "title": "Self-Represented Protective Order Hearing Guide",
+        "publisher": "Marana Municipal Court (Town of Marana)",
+        "publisher_type": "court",
+        "case_type": "protective orders",
+        "asks_for": [
+          "screenshots accepted",
+          "printed copies",
+          "copies for the other side",
+          "copies for the judge",
+          "photos/attachments"
+        ],
+        "quote": "the court is not able to consider evidence that you have on your phone"
+      }
+    ],
+    "searches": [
+      "site:azcourts.gov text messages evidence self-help",
+      "Arizona order of protection hearing evidence text messages screenshots bring phone court",
+      "superiorcourt.maricopa.gov self-represented exhibits text messages screenshots digital evidence portal",
+      "site:azcourthelp.org text messages"
+    ]
+  },
+  {
+    "n": 4,
+    "state": "Arkansas",
+    "found": true,
+    "source_url": "https://arcourts.gov/sites/default/files/Domestic%20Violence%20Handbook%20for%20Victims%20Final%20Revised%204.19.22.pdf",
+    "source_title": "Domestic Violence Handbook for Victims",
+    "publisher": "Arkansas Administrative Office of the Courts (Domestic Violence Program)",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "screenshots accepted",
+      "keep originals",
+      "photos/attachments"
+    ],
+    "quote": "If you have a smartphone and have the “take-a-screenshot” option, take a screenshot of missed calls, threatening text messages, and threatening emails.",
+    "notes": "A self-help handbook for domestic violence survivors on the Arkansas Judiciary's site, 'Updated March 22, 2022 by Administrative Office of the Courts' (written with legal aid, shelters and prosecutors). Lists as a responsibility in order of protection cases bringing all evidence to the hearing, including 'printed emails, texts, and social media messages' and printed photographs; the same 'printed texts, emails, and messages' appears for other civil cases. Says to save all digital evidence, let repeated calls go to voicemail and save it, and screenshot threatening texts. Striking safety warning: screenshots land in your photos, so it says to send them to a friend and delete them from the phone. Also says self-represented people must follow the same rules of evidence as a lawyer. Nothing on dates, times, bringing the phone or copies for the judge. Uncertain: the PDF has no cover title; the title is taken from its file name.",
+    "other_sources": [],
+    "searches": [
+      "site:arcourts.gov text messages evidence",
+      "arlegalservices.org text messages evidence court hearing screenshots",
+      "Arkansas order of protection hearing what to bring evidence texts photos self-help",
+      "site:arlegalservices.org evidence hearing \"text\"",
+      "Arkansas legal aid \"text messages\" court hearing evidence arlegalaid.org OR arlegalservices.org OR arkansasjustice.org",
+      "Legal Aid of Arkansas \"representing yourself\" court tips evidence printed copies phone",
+      "text messages screenshots evidence court hearing (allowed: arkansaslegal.org, arlegalservices.org, arcourts.gov, arkansasjustice.org, arlegalaid.org)"
+    ]
+  },
+  {
+    "n": 5,
+    "state": "California",
+    "found": true,
+    "source_url": "https://selfhelp.courts.ca.gov/DV-restraining-order/prepare-court-date",
+    "source_title": "Prepare for your restraining order court date",
+    "publisher": "Judicial Council of California (California Courts Self-Help Guide)",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "copies for the other side",
+      "copies for the judge",
+      "photos/attachments"
+    ],
+    "quote": "Make 3 copies of any document you want the judge to see.",
+    "notes": "The statewide page lists text messages (with pictures and emails) as evidence to gather, then gives general copy advice: 3 copies, one for you, one for the judge (or court file) and one for the other side. Says to check with the local self-help center before the court date if you have video or audio recordings, and that judges may require a transcript of a recording. The same wording appears on the civil harassment renewal page. Nothing on screenshots, printing texts, or bringing the phone. A county court handout (Placer, below) is much more specific: texts and other electronic evidence must be brought in a form such as printed out that can be marked and left with the court, because the court will not look at it on your phone or computer; give the other side copies of all exhibits before the hearing; bring four copies on the day; do not pre-mark exhibits; recordings with speech need a transcript.",
+    "other_sources": [
+      {
+        "url": "https://www.placer.courts.ca.gov/sites/default/files/PL-FL031%20-%20Getting%20Evidence%20Ready%20for%20Your%20Restraining%20Order%20Hearing_Eff.%20Oct.%2010%202024_FINAL.pdf",
+        "title": "Getting Evidence Ready for Your Restraining Order Hearing (form PL-FL031)",
+        "publisher": "Superior Court of California, County of Placer",
+        "publisher_type": "court",
+        "case_type": "protective orders",
+        "asks_for": [
+          "printed copies",
+          "copies for the other side",
+          "copies for the judge",
+          "photos/attachments"
+        ],
+        "quote": "The court will not be able to look at the item on your phone or computer."
+      }
+    ],
+    "searches": [
+      "site:selfhelp.courts.ca.gov text messages evidence",
+      "California courts self-help restraining order hearing evidence screenshots text messages",
+      "\"text messages, or emails, you will need to print them out\" selfhelp.courts.ca.gov"
+    ]
+  },
+  {
+    "n": 6,
+    "state": "Colorado",
+    "found": true,
+    "source_url": "https://www.coloradojudicial.gov/media/11202",
+    "source_title": "Presenting Evidence in Court",
+    "publisher": "Colorado Judicial Branch (El Paso County Combined Courts Self Help Resource Center pamphlet)",
+    "publisher_type": "court",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the other side",
+      "copies for the judge",
+      "exhibit labels",
+      "authenticate/testify who sent it",
+      "photos/attachments"
+    ],
+    "quote": "An Exhibit can be printed photographs, documents, printed text messages, recordings or other physical evidence, and more.",
+    "notes": "A two-page pamphlet (revised 05-11-21) from one county's self-help center, hosted on the statewide judicial website. Says exhibits must be readable, unmarked and able to be left with the court, so photos, text messages or emails must be printed; video or audio goes on a CD or thumb drive with your own device to play it. The copy, label and foundation tags come from general exhibit advice on the same pamphlet: bring four paper copies (court, other side, witness, you), number or letter exhibits with courtroom stickers, upload or file exhibits before a virtual hearing, and have a witness testify they recognize the exhibit and it is basically unchanged. Also explains hearsay. A newer statewide 'How to Submit Exhibits' handout on the same site (2025) covers labels, 4 copies and USB drives but never names texts. Uncertain: the LawHelp Colorado 'Evidence' page (lawhelp.colorado.gov/Evidence) appears in search results with a texts and emails section, but it refused automated access, so it was not read.",
+    "other_sources": [],
+    "searches": [
+      "site:coloradojudicial.gov text messages evidence self-help",
+      "lawhelp.colorado.gov Evidence text messages exhibit list family case"
+    ]
+  },
+  {
+    "n": 7,
+    "state": "Connecticut",
+    "found": false,
+    "source_url": "https://www.jud.ct.gov/lawlib/SRP/representation.htm",
+    "source_title": "",
+    "publisher": "",
+    "publisher_type": "court",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [],
+    "quote": "",
+    "notes": "Nothing found that names texts, screenshots or phones as evidence. Near miss: the Judicial Branch Law Libraries' 'Representing Yourself - Information for the Self-Represented' page and its 'Tips for the Self-Represented In Court In Person' card only say to keep copies of documents filed and to turn off cell phones in the courtroom. The Judicial Branch's 'Guide to Remote Hearings' PDF refused automated access, and a law-library news post on texts returned a server error, so neither was read. CTLawHelp.org pages did not appear in any search. Uncertain (search results only, not opened): a Judicial Branch e-filing guide says self-represented parties may optionally upload exhibits electronically as PDFs through E-Services in civil and family cases. Searches tried: 'site:jud.ct.gov text messages evidence self-represented'; 'Connecticut restraining order hearing evidence text messages screenshots ctlawhelp'; 'jud.ct.gov self-represented exhibits family hearing screenshots photos texts how to submit exhibits'; 'site:ctlawhelp.org text messages evidence'; 'ctlawhelp.org getting ready for court evidence copies texts photos hearing'; 'site:ctlawhelp.org restraining order hearing evidence bring'. Second pass (2026-11-30), still nothing naming texts: the Judicial Branch's 'Quick Reference Guide for Remote Court Proceedings' (revised November 13, 2020) says you must give copies of documents or evidence to all participants, including the court, before a remote hearing, and that in paperless civil and family cases exhibits must be submitted electronically on E-Services (optional for self-represented parties enrolled in E-Services); it mentions text messages only as alerts to silence during the hearing. It points to pages 14-16 of the full 'Connecticut Guide to Remote Hearings', which again returned 'forbidden'. The law-library news post (Id=6576) again returned a server error. CTLawHelp.org's topic pages load their content by script, so no article text could be read.",
+    "other_sources": [],
+    "searches": [
+      "site:jud.ct.gov text messages evidence self-represented",
+      "Connecticut restraining order hearing evidence text messages screenshots ctlawhelp",
+      "jud.ct.gov self-represented exhibits family hearing screenshots photos texts how to submit exhibits",
+      "site:ctlawhelp.org text messages evidence",
+      "ctlawhelp.org getting ready for court evidence copies texts photos hearing",
+      "site:ctlawhelp.org restraining order hearing evidence bring",
+      "text messages screenshots evidence hearing exhibits (allowed: jud.ct.gov, ctlawhelp.org)",
+      "Connecticut self-represented \"text messages\" court hearing evidence print copies judge",
+      "CTLawHelp restraining order hearing evidence texts emails photos bring copies"
+    ]
+  },
+  {
+    "n": 8,
+    "state": "Delaware",
+    "found": true,
+    "source_url": "https://www.courts.delaware.gov/Forms/Download.aspx?id=125898",
+    "source_title": "Submitting Evidence for Your Virtual Hearing (Family Court form 1048-FAQ, Rev 9/26)",
+    "publisher": "Family Court of the State of Delaware",
+    "publisher_type": "court",
+    "case_type": "family/custody",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "exhibit labels",
+      "copies for the other side",
+      "printed copies",
+      "photos/attachments"
+    ],
+    "quote": "Please click on this link for instructions on how to save pictures and videos from your phone onto a computer/tablet.",
+    "notes": "Borderline find: the guide never names text messages or screenshots. It counts as phone evidence only because it has a section on saving pictures and videos from your phone, and it defines exhibits to include recordings and material from social networking sites. For virtual hearings only (in-person hearings: bring evidence to court). Evidence must reach the court at least 2 business days before the hearing, by one email (more than 25 pages: drop it off instead) or by drop-off at the courthouse. Each exhibit must be a separate PDF named with case type, case number, party and 'Exhibit [number]'; saving as PDF is said to stop the file being tampered with. Pictures must be clearly printed for drop-off; videos go on a new flash drive the court keeps. You must share evidence with the other side. Says submitting evidence does not mean the judge will consider it. The Family Court's in-person hearing guide (chapter 4 of 'Preparing for Your Family Court Hearing') covers copies of papers and photos but never mentions phones or texts, and the Family Court hearing page says recording a proceeding is prohibited. An older 2022 version of this guide is at courts.delaware.gov/forms/download.aspx?id=167518. Second pass (2026-11-30) found no Delaware court or legal-aid page that names texts or screenshots: the Family Court's 'Understanding the Protection From Abuse Process' page mentions only photographs and tape recordings; its 'The PFA Hearing: What you can expect' guide and 'PFA FAQ' only say both sides can present evidence; the Justice of the Peace Court's 'Preparing For Trial' page says to bring papers and pictures and that electronic files can be shown on a courtroom projector from CD, DVD or USB if you tell the court in writing in advance; the Court of Common Pleas 'Tips on Going to Court' says to bring 4 copies of paperwork (original for the court, one for the other side). No Delaware legal-aid self-help page came up in searches.",
+    "other_sources": [],
+    "searches": [
+      "site:courts.delaware.gov text messages evidence hearing",
+      "Delaware Protection from Abuse hearing text messages screenshots evidence Family Court self-help legal aid",
+      "Delaware Protection from Abuse hearing evidence \"text messages\" bring court Family Court OR \"Justice of the Peace\"",
+      "\"text messages\" OR screenshots evidence hearing (allowed: courts.delaware.gov, declasi.org, dvls.org, lawhelpdelaware.org, delawarelegalhelp.org, legalhelplink.org)",
+      "Delaware Justice of the Peace Court civil trial what to bring evidence text messages photos copies self-represented"
+    ]
+  },
+  {
+    "n": 9,
+    "state": "District of Columbia",
+    "found": true,
+    "source_url": "https://dcbar.org/getmedia/7b31a0d9-93a6-4d79-9478-69159ef83250/Pro-Se-Guide-to-Evidence-in-DC-Family-Court",
+    "source_title": "Pro Se Guide to Evidence in DC Family Court",
+    "publisher": "DC Bar (guide hosted on dcbar.org; author not named in the guide)",
+    "publisher_type": "legal aid",
+    "case_type": "family/custody",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "exhibit labels",
+      "copies for the judge",
+      "copies for the other side",
+      "authenticate/testify who sent it"
+    ],
+    "quote": "How do I enter a letter, picture, email, diagram, physical object, or text message into evidence?",
+    "notes": "A 13-page step-by-step guide for people without a lawyer in DC Superior Court's Family Court. Lists texts among documentary evidence and gives sample questions to lay a foundation for a text: what is it, who is it from, whose number is that, who is it to, and how do you know. Says to mark each exhibit with a number or letter (stickers from the clerk), bring at least 3 copies for an in-person hearing (you, the judge, the other side), and meet the judge's deadlines for exhibit lists or risk not being allowed to use them. Suggests asking the other side beforehand to agree the exhibits are authentic. Copy and label advice is general exhibit advice in the same guide. Nothing on screenshots, printing, or bringing the phone. Listed as legal aid because it is a bar publication, not a court page. Legal Aid DC's remote civil protection order checklist (in other_sources) lists 'Copies of text messages or social media' as evidence and says to upload evidence to Box.com before the hearing, using a link the judge sends. Uncertain: every DC Courts page tried, HTML and PDF, returned 'forbidden' to automated reading on 2026-11-30 (DV and Family remote hearing tip sheets, 'How to prepare for court', the Family Court Self-Help Center page, and the Superior Court's 'Respondent's Guide to Court' for civil protection order hearings, 2019). Search results describe that respondent's guide as telling people to bring copies of text messages and e-mails, but it could not be opened, so the court is not used as the primary source. A DC Courts electronic-service affidavit asks for screenshots of texts or emails, but only as proof that court papers were served, not as evidence.",
+    "other_sources": [
+      {
+        "url": "https://www.legalaiddc.org/legal-info/civil-protection-order-checklist-remote-court",
+        "title": "Civil Protection Orders: Checklist for Remote Court",
+        "publisher": "Legal Aid DC (Legal Aid Society of the District of Columbia)",
+        "publisher_type": "legal aid",
+        "case_type": "protective orders",
+        "asks_for": [],
+        "quote": "Copies of text messages or social media"
+      }
+    ],
+    "searches": [
+      "site:dccourts.gov text messages evidence self-help",
+      "site:dccourts.gov self-help text messages screenshots hearing",
+      "\"Respondent's Guide\" civil protection order hearing DC \"text messages\" copies bring"
+    ]
+  },
+  {
+    "n": 10,
+    "state": "Florida",
+    "found": true,
+    "source_url": "https://www.jud6.org/trdv/view/2986",
+    "source_title": "Judicial Practice Preferences Community Violence (Honorable Doneene D. Loar, Section CV1)",
+    "publisher": "Sixth Judicial Circuit of Florida (Pinellas County), Community Violence Division",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "screenshots accepted",
+      "date",
+      "photos/attachments"
+    ],
+    "quote": "If you intend to enter text message screenshots in to evidence, please know the dates of the text messages",
+    "notes": "A judge's practice sheet for injunction (protective order) hearings in one county, not a statewide page. Says to bring printed copies and that the court cannot review your cell phone at the hearing. Warns the date is not always captured on a screenshot. Audio and video go on a CD, DVD or USB drive. People appearing by Zoom must get evidence to the court in advance. No statewide Florida court self-help page naming texts was found on flcourts.gov; Florida's guidance comes judge by judge. The Fifth Circuit order (dated 2023) says in capitals that the judge cannot look at your phone, and that texts attached to the petition are not evidence and must be brought to court anyway.",
+    "other_sources": [
+      {
+        "url": "https://www.circuit5.org/wp-content/uploads/2023/07/standing-order-on-injunctions.pdf",
+        "title": "Standing Order for Injunction Cases (Circuit Judge Don Barbee Jr., Hernando County)",
+        "publisher": "Fifth Judicial Circuit of Florida",
+        "publisher_type": "court",
+        "case_type": "protective orders",
+        "asks_for": [
+          "printed copies",
+          "photos/attachments"
+        ],
+        "quote": "Photos, text messages, or other evidence must be printed in a format that you can hand them to the judge."
+      }
+    ],
+    "searches": [
+      "Florida courts self-help text messages evidence screenshots",
+      "site:flcourts.gov text messages evidence hearing",
+      "Florida injunction hearing what to bring \"text messages\" clerk self-help circuit court",
+      "floridalawhelp.org text messages evidence injunction hearing screenshots"
+    ]
+  },
+  {
+    "n": 11,
+    "state": "Georgia",
+    "found": false,
+    "source_url": "https://georgia.gov/protective-order",
+    "source_title": "",
+    "publisher": "",
+    "publisher_type": "",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [],
+    "quote": "",
+    "notes": "No Georgia court page or Georgia legal-aid page naming texts, screenshots or phones as evidence was found. Near miss (in source_url): the State of Georgia's official portal page 'Get a Protective Order' (Georgia.gov, no agency named) is neither a court nor a legal-aid page, but it does name texts. Under 'Gather What You'll Need' it says: 'Examples may include police reports, photographs, medical records, text messages, emails, witness statements, or other documentation', and under 'Appear in Court' it says to 'Bring copies of all forms, evidence, and supporting documentation.' Other near misses that do not mention texts or phones: Georgia Legal Services Program's protective-order self-help manual (2015 and 2011 versions on georgialegalaid.org) says to bring photographs of injuries, warrants and copies of papers; Fulton County Magistrate Court's small claims defendant pamphlet says to bring copies and originals of documents and extra copies for the court and the other side; Gwinnett County Magistrate Court's 'Civil Case Presentation' FAQs say to let the other party review each exhibit first and to identify it before offering it, with a sample script for photos only; the Judicial Council's Access to Justice 'Self-Help Toolkit' (May 2026) is a guide for judges and never mentions texts. Uncertain: the Atlanta Legal Aid Gwinnett Family Law Clinic and county self-help centers may have handouts not indexed by search.",
+    "other_sources": [],
+    "searches": [
+      "Georgia courts self-help text messages evidence hearing screenshots",
+      "georgialegalaid.org text messages evidence court",
+      "text messages evidence hearing protective order custody (allowed: georgialegalaid.org, georgiacourts.gov, gasupreme.us, georgiaadvocates.org)",
+      "Georgia magistrate court self-help \"text messages\" evidence copies hearing",
+      "prepare for court hearing evidence texts emails screenshots (allowed: georgialegalaid.org, georgiacourts.gov)",
+      "\"text messages\" stalking protective order keep record (allowed: georgialegalaid.org, georgiacourts.gov)",
+      "Georgia legal aid going to court tips bring printed text messages screenshots judge",
+      "Georgia self-help center court hearing evidence \"text messages\" printed copies family violence protective order custody",
+      "\"text messages\" evidence hearing self-help (allowed: georgiacourts.gov, gasupreme.us, glsp.org, georgialegalaid.org, atlantalegalaid.org, fultoncourt.org, cobbcounty.gov, gwinnettcourts.com, accgov.com)",
+      "Georgia superior court \"Family Law Information Center\" OR \"self-help center\" hearing evidence text messages screenshots print",
+      "screenshots OR \"text message\" court evidence prepare (allowed: georgialegalaid.org, glsp.org, atlantalegalaid.org, georgiaadvocates.org, a2j.georgiacourts.gov)"
+    ]
+  },
+  {
+    "n": 12,
+    "state": "Hawaii",
+    "found": true,
+    "source_url": "https://www.courts.state.hi.us/self-help/protective_orders/family/extending_your_tro",
+    "source_title": "Extending Your Temporary Restraining Order (TRO) in Family Court",
+    "publisher": "Hawaii State Judiciary (Self-Help, Family Court protective orders)",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the judge",
+      "copies for the other side"
+    ],
+    "quote": "Bring evidence such as personal records, emails, text messages, medical and police reports (paper copies for the court and the other party).",
+    "notes": "Only a one-line mention of texts in a list of evidence types for the hearing on keeping a domestic-abuse restraining order in place; it applies to both sides. Asks for paper copies for the court and the other party, but says nothing about dates, screenshots, phones or proving who sent the texts. The Judiciary's general 'Tips on Going to Court' page lists receipts, contracts, letters, bills and photos but not texts, and its main TRO filing pages do not mention texts either.",
+    "other_sources": [],
+    "searches": [
+      "Hawaii courts self-help text messages evidence hearing",
+      "text messages screenshots evidence (allowed: courts.state.hi.us, hawaii.gov, lawhelp.org, legalaidhawaii.org)",
+      "Hawaii family court temporary restraining order hearing bring evidence text messages photos copies",
+      "legalaidhawaii.org text messages evidence court hearing",
+      "harassment injunction texts emails social media evidence self-help (allowed: legalaidhawaii.org, courts.state.hi.us, hawaiiantelegal.org)"
+    ]
+  },
+  {
+    "n": 13,
+    "state": "Idaho",
+    "found": true,
+    "source_url": "https://api.isc.idaho.gov/uploads/Family_Court_District_6/1784214502016-Civil-Protection-Order-Guide-4.25.25-1.pdf",
+    "source_title": "Civil Protection Order Guide",
+    "publisher": "Idaho Sixth Judicial District Family Court (guide posted on the Idaho Supreme Court website)",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "photos/attachments",
+      "printed copies"
+    ],
+    "quote": "This may include police reports, photographs, hospital reports, recorded audio messages, or text messages.",
+    "notes": "A five-page guide linked from the Sixth Judicial District's Domestic Violence Court 'Hearings & Orders' page on the Idaho Supreme Court site (isc.idaho.gov/district-6/family-court/domestic-violence-court/hearings-orders); Bannock County's old link to it now forwards there. Only a one-line mention of texts, in its 'Practical Tips for the Hearing': collect and bring documents that help prove you need the order, which may include photographs, recorded audio messages or text messages (the quote leaves off a footnote star after 'text messages'). The footnote warns that if the court holds online video hearings you may have to send your evidence to the court at least a day before. It also says to gather your paperwork and evidence 'on paper' (the printed copies tag comes from that general advice) and that you can upload evidence online through the Idaho Guide and File system. Nothing on proving who sent texts. Uncertain: the guide does not name its author; it is written for Bannock County, refers people to Idaho Legal Aid's advice line, and its file dates (made 14 Feb 2023, updated 2025) match Idaho Legal Aid's 'Civil Protection Order Guide - 2.14.23', which still blocks automated reading. The Idaho Supreme Court e-filing guide that earlier search results said lists texts (isc.idaho.gov/gf/ID-GF-CPO-E-file.pdf) still returns 'not found'.",
+    "other_sources": [
+      {
+        "url": "https://idaholegalaid.org/sites/default/files/2025-12/utility-shutoff-guide.pdf",
+        "title": "What To Do If Your Landlord Shuts Off Your Utility Service(s)?",
+        "publisher": "Idaho Legal Aid Services, Inc.",
+        "publisher_type": "legal aid",
+        "case_type": "landlord-tenant (utility shutoff repair case)",
+        "asks_for": [
+          "photos/attachments"
+        ],
+        "quote": "letters, or notices, photographs, recorded audio messages, or text messages"
+      }
+    ],
+    "searches": [
+      "Idaho court assistance office text messages evidence hearing",
+      "text messages screenshots evidence exhibits (allowed: courtselfhelp.idaho.gov, isc.idaho.gov, idaholegalaid.org)",
+      "courtselfhelp.idaho.gov protection order hearing evidence text messages emails photos",
+      "Idaho legal aid protection order hearing \"text messages\" evidence guide",
+      "preparing for trial exhibits evidence copies self-represented (allowed: courtselfhelp.idaho.gov, idaholegalaid.org)",
+      "Idaho civil protection order guide \"text messages\" evidence hearing"
+    ]
+  },
+  {
+    "n": 14,
+    "state": "Illinois",
+    "found": true,
+    "source_url": "https://17thcircuit.illinoiscourts.gov/general-orders/family-division-general-order-no-4",
+    "source_title": "Family Division: General Order No. 4 (4.08 Procedure for Hearings and Submission of Documents to the Court - Family Division)",
+    "publisher": "17th Judicial Circuit Court of Illinois (Winnebago and Boone counties), Family Division",
+    "publisher_type": "court",
+    "case_type": "family/custody",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "date",
+      "time",
+      "phone number",
+      "printed copies",
+      "copies for the judge",
+      "copies for the other side",
+      "exhibit labels",
+      "photos/attachments"
+    ],
+    "quote": "When possible, copies of text messages or emails should include the electronic timestamps showing the date and time of each message",
+    "notes": "A local court order for virtual (Zoom) family hearings in one circuit, not a statewide self-help page. Lists print-outs of text messages and social media posts as exhibits to give the judge before the hearing. Asks for the date and time of each message and the sender's phone number or email address. Exhibits are exchanged with the other side and sent to the judge through the eFileIL e-filing system, with an exhibit list and each page numbered with its exhibit number; people must be ready to 'Share Screen' each exhibit. Video or audio recordings need approval in advance. Copies, labels and e-filing tags come from the general exhibit rules in the same order. No statewide Illinois court self-help page naming texts was found. Illinois Legal Aid Online (other source) warns that many courts don't allow phones in the courtroom and that even where they do, you may not be able to present evidence from them.",
+    "other_sources": [
+      {
+        "url": "https://www.illinoislegalaid.org/legal-information/rules-evidence-basics",
+        "title": "Rules of evidence basics",
+        "publisher": "Illinois Legal Aid Online",
+        "publisher_type": "legal aid",
+        "case_type": "general/all cases",
+        "asks_for": [
+          "printed copies",
+          "copies for the judge",
+          "photos/attachments"
+        ],
+        "quote": "If you have evidence on your phone, like pictures or text messages, transfer it to a physical format, like a printout or USB drive"
+      }
+    ],
+    "searches": [
+      "illinoiscourts.gov self-help text messages evidence screenshots hearing",
+      "illinoislegalaid.org text messages evidence court screenshots",
+      "\"text messages\" order of protection hearing evidence instructions Illinois Supreme Court standardized form (allowed: illinoiscourts.gov, ilcourthelp.gov, cookcountycourt.org, cookcountyclerkofcourt.org)"
+    ]
+  },
+  {
+    "n": 15,
+    "state": "Indiana",
+    "found": true,
+    "source_url": "https://indianalegalhelp.org/eviction-frequently-asked-questions/",
+    "source_title": "Eviction Frequently Asked Questions",
+    "publisher": "Indiana Legal Help",
+    "publisher_type": "legal aid",
+    "case_type": "eviction",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the other side",
+      "copies for the judge",
+      "keep originals",
+      "photos/attachments"
+    ],
+    "quote": "It is likely that you will not be able to use your phone or tablet to show pictures, texts, or emails",
+    "notes": "Indiana's statewide self-help site, eviction pages only. Warns you probably cannot show texts on your phone in court, so bring paper copies: 3 of each (for you, the other side and the court), and 'paper printouts' of emails, texts and photos. Also says to save all emails and texts. Nothing on dates, screenshots or proving who sent them. No Indiana court self-help page naming texts was found: the courts' Self-Service Legal Center 'Preparing for Court' page and the 2026 Small Claims Manual only say to bring copies of papers. A county protective-order brochure (Henry County, by the advocacy group Safe At Home) lists 'Screenshots of necessary text messages' but is neither a court nor a legal-aid page, so it is left out.",
+    "other_sources": [
+      {
+        "url": "https://www.indianalegalservices.org/wp-content/uploads/2026/02/2026-ILS-Eviction-Court-Info-Sheet-v1.pdf",
+        "title": "About Evictions (2026 ILS Eviction Court Info Sheet)",
+        "publisher": "Indiana Legal Services",
+        "publisher_type": "legal aid",
+        "case_type": "eviction",
+        "asks_for": [
+          "printed copies",
+          "photos/attachments"
+        ],
+        "quote": "The court cannot look at your phone for evidence."
+      }
+    ],
+    "searches": [
+      "Indiana courts self-help text messages evidence hearing screenshots",
+      "text messages evidence hearing protective order small claims (allowed: in.gov, indianalegalhelp.org, indianalegalservices.org)",
+      "Indiana self-service legal center preparing for hearing evidence exhibits \"text messages\"",
+      "indianalegalhelp.org text messages screenshots evidence court hearing",
+      "evidence hearing texts phone protective order custody what to bring (allowed: indianalegalhelp.org, indianalegalservices.org, in.gov)",
+      "\"Indiana Legal Help\" OR \"Indiana Legal Services\" prepare for court hearing bring copies text messages photos"
+    ]
+  },
+  {
+    "n": 16,
+    "state": "Iowa",
+    "found": true,
+    "source_url": "https://www.iowacourts.gov/faq/small-claims-filing-a-petition/",
+    "source_title": "Small Claims, Filing a Petition",
+    "publisher": "Iowa Judicial Branch (FAQ)",
+    "publisher_type": "court",
+    "case_type": "small claims",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "photos/attachments"
+    ],
+    "quote": "Evidence, or exhibits, can include, for example, testimony from witnesses who are knowledgeable about your claim, photos, documents, printed emails, printed text messages",
+    "notes": "Only a one-line mention of 'printed text messages' in a list of evidence types for small claims. Striking: says you are required to e-file any printed or photographic exhibits at least a day before the hearing (unless exempt from e-filing), and to bring copies of your exhibits to court either way. Nothing on dates, screenshots, the phone itself or proving who sent texts. The Iowa courts' protective-order FAQ pages (domestic, elder and sexual abuse) mention phone and social media contact only as things a court can forbid, not as evidence. The older Iowa courts FAQ 'What evidence should I bring to court?' now returns 'not found'. Iowa Legal Aid was not checked because the web search limit was reached.",
+    "other_sources": [],
+    "searches": [
+      "Iowa courts self-help text messages evidence hearing screenshots",
+      "text messages evidence hearing exhibits (allowed: iowacourts.gov, iowalegalaid.org)",
+      "Iowa Judicial Branch small claims \"text messages\" printed exhibits e-file before hearing (not run: search limit reached; found instead by reading the iowacourts.gov FAQ pages directly)"
+    ]
+  },
+  {
+    "n": 17,
+    "state": "Kansas",
+    "found": true,
+    "source_url": "https://www.kansaslegalservices.org/node/2036/pfa-tips-tricks-part-1-preparing-your-pfa-or-pfs",
+    "source_title": "PFA Tips & Tricks: Part 1: Preparing for Your PFA or PFS",
+    "publisher": "Kansas Legal Services",
+    "publisher_type": "legal aid",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the judge",
+      "copies for the other side"
+    ],
+    "quote": "Information on the phone must be printed off first, or the phone itself must be formally entered into evidence (which is complex).",
+    "notes": "Kansas's main legal-aid site, page on protection-from-abuse and stalking orders. Says not to rely on showing the judge your phone screen: print it first. Gives a 'crucial copy rule' of 3 copies of anything you want in evidence (for you, the court and the other side). It talks about evidence on the phone in general and never uses the words 'text messages' or 'screenshots'. Other Kansas Legal Services court pages checked (small claims, getting ready for court, domestic violence FAQ, PFA tips part 2) say nothing about texts. Uncertain: the Kansas Judicial Branch sites (kscourts.gov and its self-help site self-help.kscourts.gov) blocked automated reading, so the court's own self-help pages could not be checked; Johnson County District Court's self-help, small claims and protection pages do not mention texts. Found by browsing the Kansas Legal Services site map after the web search limit was reached.",
+    "other_sources": [],
+    "searches": [
+      "No web searches: the shared search limit was reached. Pages were found by reading the Kansas Legal Services site map and the Johnson County District Court site directly; kscourts.gov and self-help.kscourts.gov refused automated access (403)."
+    ]
+  },
+  {
+    "n": 18,
+    "state": "Kentucky",
+    "found": true,
+    "source_url": "https://www.kycourts.gov/Legal-Help/Documents/P123ProtectiveOrderBooklet.pdf",
+    "source_title": "How to Obtain a Protective Order",
+    "publisher": "Kentucky Court of Justice, Administrative Office of the Courts",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "photos/attachments"
+    ],
+    "quote": "If you have evidence (texts, photos) on a phone or other device, try to print it out",
+    "notes": "A 12-page court booklet (dated February 2025), linked from the Kentucky courts' Legal Self-Help page. In 'What should you bring to the hearing?' it says to print texts and photos from a phone so they can go into the official court record. Only a one-line mention: nothing on dates, screenshots, proving who sent them or showing the whole thread. In the PDF a page number ('4') falls in the middle of this sentence, which may trip an automatic quote check. Other Kentucky court guides checked (Small Claims Handbook; 'Your Day in Court' from the Kentucky Access to Justice Commission) and Kentucky Justice Online's 'Tips for Representing Yourself in Court' mention phones only as something to silence in the courtroom. Found by reading the court's Legal Self-Help page directly after the web search limit was reached.",
+    "other_sources": [],
+    "searches": [
+      "No web searches: the shared search limit was reached. Pages were found by reading kycourts.gov's Legal Self-Help page and the Kentucky Justice Online (kyjustice.org) site map directly."
+    ]
+  },
+  {
+    "n": 19,
+    "state": "Louisiana",
+    "found": false,
+    "source_url": "",
+    "source_title": "",
+    "publisher": "",
+    "publisher_type": "",
+    "case_type": "",
+    "checked": "2026-11-30",
+    "asks_for": [],
+    "quote": "",
+    "notes": "No court self-help page found that names texts, screenshots or phones as evidence. The Louisiana Supreme Court law library's self-help guide (lasc.libguides.com/SRL), the State Bar's 'representing yourself' brochure and the 24th JDC custody guide only say to bring evidence and copies, without mentioning texts. Second pass: the Orleans Civil District Court Self-Help Resource Center page has no evidence advice; the Supreme Court's protective order instructions (LPOR A and Y) only say the petition can be used as evidence; the Supreme Court's 'Filing Steps' page loads by script behind a Google captcha component, so it could not be read. Southeast Louisiana Legal Services (slls.org, 296 posts and pages scanned) tells renters to notify landlords by text or email and keep copies so they can prove it, but never gives advice on presenting texts in court; not counted. Uncertain: the state's main legal-aid site, louisianalawhelp.org, again refused automated reading (HTTP 403), so its eviction and protective order pages could not be checked; a search result suggests its eviction page may mention texts. Near miss: Loyola Law School's Pro Bono desk manual (probonodeskmanual.loyno.edu/node/1545) says to have the phone in court and present printouts or screenshots, but it is written for volunteer lawyers, not a court or self-help site. Searches tried: see the list below.",
+    "other_sources": [],
+    "searches": [
+      "Louisiana courts self-help text messages evidence",
+      "Louisiana protective order hearing evidence text messages screenshots louisianalawhelp",
+      "site:louisianalawhelp.org text messages evidence",
+      "site:lasc.org self-represented litigant evidence hearing text messages",
+      "louisianalawhelp.org protective order hearing what to bring evidence texts",
+      "Louisiana self-help resource center district court family hearing exhibits text messages print",
+      "\"Louisiana\" \"text messages\" court hearing evidence self-represented guide \"screenshots\" lawhelp OR \"legal aid\" OR \"slls\"",
+      "Louisiana eviction hearing evidence text messages print copies tenant guide legal aid",
+      "site:lasc.org \"text messages\" OR \"screenshots\" protective order",
+      "louisianalawhelp.org text messages evidence hearing protective order screenshots",
+      "Louisiana protective order hearing \"text messages\" bring court self-help OR \"legal services\" slls OR \"Acadiana Legal\" OR \"Southeast Louisiana Legal\"",
+      "Louisiana district court self-help desk family court hearing \"text messages\" OR \"screenshots\" evidence pro se Orleans OR \"East Baton Rouge\" OR Jefferson"
+    ]
+  },
+  {
+    "n": 20,
+    "state": "Maine",
+    "found": false,
+    "source_url": "https://www.courts.maine.gov/help/guides/sc-guide-2026.pdf",
+    "source_title": "",
+    "publisher": "",
+    "publisher_type": "",
+    "case_type": "",
+    "checked": "2026-11-30",
+    "asks_for": [],
+    "quote": "",
+    "notes": "Not found: no Maine court or legal-aid self-help page found that names text messages, screenshots or phones as evidence. Near miss (URL above): the court's small claims guide (now the 2026 edition) lists emails among documents to bring and says to bring the original and two copies of any document for the judge, but never mentions texts; emails alone do not count, so this row was changed from found to not found. All 30 or so English guides and brochures linked from the court's Help pages (protection from abuse and harassment guide of November 2025, family separation guide, families in child protection cases guide, eviction brochure, small claims guide and brochure) were checked; they mention texting and social media only as forms of forbidden contact in protection cases. The Maine Supreme Judicial Court's opinion in Deah v. Cuthbert (2018) discusses printed texts and emails as exhibits, but it is a case decision, not self-help guidance. Uncertain: the state's main legal-aid site, Pine Tree Legal Assistance (ptla.org), refused automated reading again (HTTP 403), and no ptla.org page about texts turned up in any search, so it may still have one. Searches tried: see the list below.",
+    "other_sources": [],
+    "searches": [
+      "site:maine.gov/courts text messages evidence",
+      "Maine protection from abuse hearing evidence text messages screenshots",
+      "ptla.org text messages evidence court hearing",
+      "courts.maine.gov exhibits self-represented \"text messages\" OR \"screenshots\" guide",
+      "site:ptla.org \"text messages\"",
+      "Pine Tree Legal Assistance protection from abuse hearing what to bring evidence texts emails photos",
+      "Maine Judicial Branch guide family matters hearing evidence exhibits \"text\" self-represented",
+      "\"Pine Tree Legal\" protection from abuse \"final hearing\" evidence emails texts Facebook messages",
+      "Maine protection from abuse hearing \"text messages\" evidence ptla OR courts.maine.gov",
+      "ptla.org \"text messages\" court hearing evidence screenshots print",
+      "Maine Volunteer Lawyers Project OR helpmelaw.org protection from abuse hearing evidence \"text messages\""
+    ]
+  },
+  {
+    "n": 21,
+    "state": "Maryland",
+    "found": true,
+    "source_url": "https://www.peoples-law.org/preparing-final-protective-order-hearing",
+    "source_title": "Preparing for the Final Protective Order Hearing",
+    "publisher": "Maryland People's Law Library (Maryland Thurgood Marshall State Law Library, a court-related agency of the Maryland Judiciary)",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "photos/attachments"
+    ],
+    "quote": "Text messages or voicemail recordings from the Respondent",
+    "notes": "Only a one-line mention of texts and voicemails in a list of evidence to gather; also says affidavits from witnesses are not enough. The site is run by the state law library, which the page calls a court-related agency of the Maryland Judiciary, so it is counted as a court source. The same site's 'Social Media Evidence at Trial' page says more: take photos or screenshots, print them to show the judge, and be ready to explain how and when you took them and made copies; it also notes small claims cases have no rule against hearsay. Its 'Proving a Fact in Court' page (linked from the hearing page, but it says only 'messages', not texts) gives the general exhibit steps: give exhibits to the other party ahead of time, one copy for you and one for the other party, ask the clerk how to mark exhibits. Uncertain: the Maryland Courts' own protective order hearing tip sheet (mdcourts.gov PDF) refused automated reading, so it may also mention texts; the court's video page itself does not.",
+    "other_sources": [
+      {
+        "url": "https://www.peoples-law.org/social-media-evidence-trial",
+        "title": "Social Media Evidence at Trial",
+        "publisher": "Maryland People's Law Library (Maryland Thurgood Marshall State Law Library)",
+        "publisher_type": "court",
+        "case_type": "general/all cases",
+        "asks_for": [
+          "screenshots accepted",
+          "printed copies",
+          "authenticate/testify who sent it"
+        ],
+        "quote": "Be prepared to tell the judge how and when you took the photos or screenshots and how you made copies of them for court."
+      },
+      {
+        "url": "https://www.peoples-law.org/proving-fact-court",
+        "title": "Proving a Fact in Court",
+        "publisher": "Maryland People's Law Library (Maryland Thurgood Marshall State Law Library)",
+        "publisher_type": "court",
+        "case_type": "general/all cases",
+        "asks_for": [
+          "copies for the other side",
+          "exhibit labels",
+          "authenticate/testify who sent it"
+        ],
+        "quote": "You have made enough copies of the original (one for you, one for the other party)."
+      }
+    ],
+    "searches": [
+      "site:mdcourts.gov text messages evidence self-help",
+      "Maryland courts protective order hearing evidence screenshots text messages",
+      "site:mdcourts.gov \"text messages\" exhibits OR \"bring\" court help"
+    ]
+  },
+  {
+    "n": 22,
+    "state": "Massachusetts",
+    "found": true,
+    "source_url": "https://www.mass.gov/info-details/protection-order-process",
+    "source_title": "Protection order process",
+    "publisher": "Massachusetts Court System (Executive Office of the Trial Court)",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "photos/attachments"
+    ],
+    "quote": "This could include text messages, voicemails, or photos.",
+    "notes": "The self-help FAQ only names texts, voicemails and photos as things to bring to a protection order hearing, and says to contact the court to present evidence through documents or photos. (The old URL 'protection-orders-during-covid-19' now redirects here; last updated April 14, 2025.) Striking: the court system's Massachusetts Guide to Evidence added a 'Digital evidence' section (Section 1119, adopted 02/01/2026) that says texts and other digital evidence should be printed in ordinary courtroom hearings, that printed screenshots should show the sender's name, time and date, that images must be legible, and that judges should make reasonable efforts so self-represented people are fully heard; it notes parties often ask judges to look at evidence on their own phones. That guide is written for judges and lawyers, not as a self-help page. Mass Legal Services' 2019 how-to (an advocates' library, not the public MassLegalHelp site) says texts must be authenticated with a copy that links the message to the texter plus testimony, and that copies should show the date, time and the sender's phone number. No text-message page was found on the public legal-aid site masslegalhelp.org.",
+    "other_sources": [
+      {
+        "url": "https://www.mass.gov/guide-to-evidence/section-1119-digital-evidence",
+        "title": "Section 1119. Digital evidence (Massachusetts Guide to Evidence)",
+        "publisher": "Massachusetts Court System (Trial Court Law Libraries; Massachusetts Guide to Evidence)",
+        "publisher_type": "court",
+        "case_type": "general/all cases",
+        "asks_for": [
+          "printed copies",
+          "screenshots accepted",
+          "sender name",
+          "time",
+          "date",
+          "photos/attachments"
+        ],
+        "quote": "When printed on paper, “screenshots” should include relevant information from the image (e.g., sender’s name, time, date, and the like)."
+      },
+      {
+        "url": "https://www.masslegalservices.org/content/text-messages-evidence-how-overview",
+        "title": "Text Messages as Evidence: a How-To Overview",
+        "publisher": "Mass Legal Services (Massachusetts Law Reform Institute)",
+        "publisher_type": "legal aid",
+        "case_type": "general/all cases",
+        "asks_for": [
+          "authenticate/testify who sent it",
+          "screenshots accepted",
+          "date",
+          "time",
+          "phone number"
+        ],
+        "quote": "Electronic timestamps showing the date and time of each message."
+      }
+    ],
+    "searches": [
+      "site:mass.gov text messages evidence court hearing self-represented",
+      "Massachusetts 209A restraining order hearing bring text messages screenshots mass.gov",
+      "masslegalhelp.org text messages evidence court screenshots",
+      "site:masslegalhelp.org \"text messages\""
+    ]
+  },
+  {
+    "n": 23,
+    "state": "Michigan",
+    "found": true,
+    "source_url": "https://www.oaklandcountymi.gov/home/showpublisheddocument/1088/638581948492030000",
+    "source_title": "Legal Process Instructions for PERSONAL PROTECTION ORDERS",
+    "publisher": "Oakland County Circuit Court PPO Office",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "screenshots accepted",
+      "copies for the judge",
+      "photos/attachments"
+    ],
+    "quote": "Copies of text messages, emails, pictures etc. if there are any.",
+    "notes": "One county's court, not a statewide page: a booklet from the Oakland County Circuit Court PPO Office (the link forwards to a PDF, ppo-instr.pdf, on the county's file server). Lists copies of text messages, emails and pictures as evidence, and says you must give the court a copy of all evidence in PDF format if you want the judge to review it. Striking: filing is completely electronic, and any evidence on your phone or on paper must be scanned and turned into a PDF; it gives step-by-step instructions for turning 'pictures/screenshots of text messages or phone call logs' into a PDF with a free phone app and emailing them to the PPO Office. A photo of a paper document turned into a PDF is not accepted, and the PPO Office cannot take video or audio files for emergency (ex parte) requests. Warns that everything filed is public record and the respondent receives a copy of all evidence, so remove personal details first. Nothing on proving who sent texts. No statewide Michigan court self-help page naming texts was found; court-site search results were judges' benchbooks, rules and opinions. The statewide legal-aid site, Michigan Legal Help, says more (listed below): its county-by-county PPO step instructions say photos and mobile phone screenshots can be uploaded as jpg or png files, and to put attachments in date order (oldest first) or number them. That text sits on a page named 'ppo.1.ah.Cass' (the Cass County version of the step instructions for asking for a PPO with a hearing); the main step pages only show it after choosing a county. Its 'Defending Against a Personal Protection Order' page also says to tell the judge about evidence such as e-mails and text messages.",
+    "other_sources": [
+      {
+        "url": "https://michiganlegalhelp.org/ppo1ahcass",
+        "title": "ppo.1.ah.Cass",
+        "publisher": "Michigan Legal Help",
+        "publisher_type": "legal aid",
+        "case_type": "protective orders",
+        "asks_for": [
+          "screenshots accepted",
+          "in order",
+          "exhibit labels",
+          "photos/attachments"
+        ],
+        "quote": "For photos and mobile phone screenshots, you can upload jpg or png files."
+      },
+      {
+        "url": "https://michiganlegalhelp.org/resources/housing/going-court-eviction-case",
+        "title": "Going to Court in an Eviction Case",
+        "publisher": "Michigan Legal Help",
+        "publisher_type": "legal aid",
+        "case_type": "eviction",
+        "asks_for": [],
+        "quote": "Letters, e-mails, or text messages you’ve gotten from your landlord or housing department"
+      }
+    ],
+    "searches": [
+      "site:michiganlegalhelp.org text messages evidence",
+      "site:courts.michigan.gov text messages screenshots evidence self-help PPO hearing",
+      "Michigan Legal Help \"evidence\" article hearing exhibits photos screenshots text messages prepare",
+      "Michigan Legal Help preparing for your PPO hearing evidence text messages screenshots",
+      "\"mobile phone screenshots\" jpg png upload evidence Michigan (allowed: michiganlegalhelp.org, courts.michigan.gov, mjieducation.mi.gov)",
+      "\"text messages\" exhibits trial custody hearing prepare evidence (allowed: michiganlegalhelp.org)"
+    ]
+  },
+  {
+    "n": 24,
+    "state": "Minnesota",
+    "found": true,
+    "source_url": "https://www.lawhelpmn.org/self-help-library/fact-sheet/getting-landlord-make-repairs",
+    "source_title": "Getting a Landlord to Make Repairs",
+    "publisher": "LawHelp Minnesota (Minnesota legal aid)",
+    "publisher_type": "legal aid",
+    "case_type": "housing repairs (rent escrow)",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "date",
+      "time"
+    ],
+    "quote": "If you send a text or email, make sure you can print them out with a date and time stamp.",
+    "notes": "Legal-aid page used because no Minnesota court page found names texts as evidence. LawHelpMN's repairs fact sheet (updated 09/2026) says some judges are ok with texts and emails asking for repairs, that they should print with a date and time stamp, and, for the rent escrow hearing, to 'Print emails, text messages, and other things showing you asked the landlord to make the repairs.' A second LawHelpMN fact sheet (third-party custody) lists text messages among examples of trial evidence. Court near miss: the Minnesota Judicial Branch 'Evidence and Exhibits' help topic never names texts; it says to bring the original and at least three copies of documents, number or letter exhibits, and lay a foundation. Striking: since January 1, 2025 everyone must upload exhibits ahead of time to the Minnesota Digital Exhibit System (MNDES), which takes documents, images, video and audio; the conciliation court FAQ says at least 3 days before the hearing. LawHelpMN's protection order fact sheet mentions texts only as harassment or forbidden contact. Of 36 LawHelpMN court-related fact sheets scanned, only these two name texts as evidence. Uncertain: mncourts.gov refused direct downloads of its MNDES handouts (HTTP 403), so those were not read.",
+    "other_sources": [
+      {
+        "url": "https://www.lawhelpmn.org/self-help-library/fact-sheet/third-party-custody",
+        "title": "Third-Party Custody",
+        "publisher": "LawHelp Minnesota (Minnesota legal aid)",
+        "publisher_type": "legal aid",
+        "case_type": "family/custody",
+        "asks_for": [],
+        "quote": "Examples of evidence can be school records, medical records, pictures, or text messages."
+      }
+    ],
+    "searches": [
+      "site:mncourts.gov text messages evidence self-help (not run: search budget used up)",
+      "Minnesota order for protection hearing evidence text messages screenshots court self-help (not run: search budget used up)",
+      "site:mncourts.gov \"text messages\"",
+      "lawhelpmn.org \"text messages\" OR \"screenshots\" evidence hearing harassment restraining order",
+      "site:mncourts.gov screenshots OR \"cell phone\" exhibits hearing self-help"
+    ]
+  },
+  {
+    "n": 25,
+    "state": "Mississippi",
+    "found": true,
+    "source_url": "https://www.msatjc.org/web/content/2450?download=1",
+    "source_title": "Overview of Mississippi's Evidence Rules",
+    "publisher": "Mississippi Access to Justice Commission (linked from the Mississippi Judiciary's website)",
+    "publisher_type": "court",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the other side",
+      "copies for the judge",
+      "exhibit labels",
+      "authenticate/testify who sent it",
+      "photos/attachments"
+    ],
+    "quote": "",
+    "notes": "A two-page brochure from the 'Preparing for Court' page of the state Access to Justice Commission (no Mississippi court page itself was found that names texts). It lists 'Texts', 'Emails', 'FaceBook Posts', 'Voicemails', 'Pictures' and 'Video Recordings' as kinds of evidence; that one-word list is its only mention of texts. The tags come from its general exhibit advice on the same brochure: bring the original exhibits and at least two copies, give copies to the other party and the judge, ask the clerk or court reporter to mark the exhibit with a number, and explain that the exhibit is reliable and that you or the witness is familiar with it. It also warns that testimony about an original document, video or picture will not be allowed if you can introduce the original. Quote left empty: the PDF has no copyable text layer (its wording was read from the page image), so a word-for-word check against the live file is not possible. The court-linked 'MS Justice Court Help' site's 'How to Prepare' page (publisher unclear) says to print at least three copies of supporting documents such as emails, and that no electronic devices are allowed while court is in session. Uncertain: the shared web search budget ran out before any search for Mississippi could run, so this was found by browsing courts.ms.gov and msatjc.org menus; the legal-aid site mslegalservices.org was not checked.",
+    "other_sources": [],
+    "searches": [
+      "none run: shared web search budget used up; browsed courts.ms.gov, msatjc.org (Preparing for Court) and msjusticecourthelp.com directly"
+    ]
+  },
+  {
+    "n": 26,
+    "state": "Missouri",
+    "found": false,
+    "source_url": "https://www.lsmo.org/node/641/order-protection",
+    "source_title": "Order of Protection",
+    "publisher": "",
+    "publisher_type": "",
+    "case_type": "",
+    "checked": "2026-11-30",
+    "asks_for": [],
+    "quote": "",
+    "notes": "No Missouri court or legal-aid self-help page found that names texts, screenshots or phones as evidence. Near miss (URL above): Missouri Legal Services' Order of Protection page says to bring witnesses, documents and photos, to bring three copies of each piece of evidence and have the clerk mark one as an exhibit, and to give a copy to the respondent before discussing it, but it never mentions texts. Missouri Courts pages read this time (the site worked through the page reader, though some pages returned errors): 'Stop Abuse and Stalking', 'What You Need to Know When You Represent Yourself in Court', 'The Steps in a Court Case 1-3', 'Trial Process', and the Spanish 'Steps 4-6' (says to bring copies of evidence for the court and the other parties); none names texts as evidence. The court's protection order forms mention texts only as forbidden contact. Uncertain: the English 'Steps in a Court Case 4-6' page returned a server error, and lsmo.org limited how many of its pages could be read (Representing Yourself in a Family Matter was read; custody, small claims and eviction pages were not). mo.legal is a link-shortener domain, not a self-help site. Searches tried: see the list below.",
+    "other_sources": [],
+    "searches": [
+      "none run: shared web search budget used up; tried courts.mo.gov (bot check), lawhelpmo.org (no such site) and lawmo.org directly",
+      "Missouri courts self-help text messages evidence hearing mo.legal",
+      "site:mo.legal \"text messages\" evidence hearing",
+      "Missouri order of protection full hearing what to bring evidence text messages copies court self-help guide",
+      "Missouri legal aid \"text messages\" \"screenshots\" court hearing evidence lsem OR lawmo OR lsmo OR mmls"
+    ]
+  },
+  {
+    "n": 27,
+    "state": "Montana",
+    "found": true,
+    "source_url": "https://montanalawhelp.org/resource/tips-representing-yourself-court-0",
+    "source_title": "Tips for Representing Yourself in Court",
+    "publisher": "Montana Legal Services Association (MontanaLawHelp.org)",
+    "publisher_type": "legal aid",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "bring the phone",
+      "authenticate/testify who sent it",
+      "keep originals",
+      "copies for the other side",
+      "exhibit labels"
+    ],
+    "quote": "Other times, the judge will let you just print off the message or show it on your phone.",
+    "notes": "No Montana court page found that mentions texts; the court's self-help pages and protective order packet only cover forms. This legal-aid page has a question 'How do I use text messages as an exhibit?' and says it varies from judge to judge: some judges require a representative from your cell-phone company to come to court to verify the text is real, others let you print it or show it on your phone. Says 'If the text is important, don't delete it!' Copies and labels come from its general exhibit advice: make two copies of each exhibit so you and the other party each have one and the judge keeps the original; ask the clerk to label exhibits ('Exhibit A'). Showing the phone is offered as one option, not a requirement.",
+    "other_sources": [
+      {
+        "url": "https://montanalawhelp.org/resource/how-represent-yourself-order-protection-hearing-montana",
+        "title": "How to Represent Yourself in an Order of Protection Hearing in Montana",
+        "publisher": "Montana Legal Services Association (MontanaLawHelp.org)",
+        "publisher_type": "legal aid",
+        "case_type": "protective orders",
+        "asks_for": [
+          "printed copies"
+        ],
+        "quote": "For example, if you are using text messages, print out 3 copies of those messages."
+      },
+      {
+        "url": "https://www.montanalawhelp.org/resource/how-use-evidence-order-protection-hearing-montana",
+        "title": "How to Use Evidence in an Order of Protection Hearing in Montana",
+        "publisher": "Montana Legal Services Association (MontanaLawHelp.org)",
+        "publisher_type": "legal aid",
+        "case_type": "protective orders",
+        "asks_for": [
+          "authenticate/testify who sent it",
+          "photos/attachments"
+        ],
+        "quote": "Evidence may also be documents, photos, text messages, or things like torn clothing or damaged property."
+      }
+    ],
+    "searches": [
+      "Montana courts self-help text messages evidence",
+      "site:courts.mt.gov text messages screenshots",
+      "courts.mt.gov self help order of protection hearing evidence exhibits copies",
+      "Montana self-help law center \"text messages\" evidence hearing courts.mt.gov selfhelp"
+    ]
+  },
+  {
+    "n": 28,
+    "state": "Nebraska",
+    "found": true,
+    "source_url": "https://nebraskajudicial.gov/administration/self-represented-litigant-resources/small-claims",
+    "source_title": "Small Claims | Nebraska Judicial Branch",
+    "publisher": "Nebraska Judicial Branch (Self-Represented Litigant Resources)",
+    "publisher_type": "court",
+    "case_type": "small claims",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "whole conversation",
+      "date",
+      "time",
+      "screenshots accepted",
+      "copies for the judge",
+      "copies for the other side",
+      "photos/attachments"
+    ],
+    "quote": "Print 3 copies of all documents, text messages, emails and/or photos.",
+    "notes": "The court's small claims page (and its 'Getting Ready for Trial Guide', form CC 4:20-G3, dated 07/2026) says to print 3 copies of text messages, include the entire conversation, include dates and times, and number each page. Copies go to 'court, defense, you'. Lists screenshots as a kind of evidence. Striking: 'The judge cannot look at evidence on your phone, computer or tablet,' and a warning that evidence on a cell phone must be printed before the hearing. Videos go on new flash drives (3 in Douglas County). Evidence is held by the clerk for at least 30 days for appeal. Only covers small claims; the protection order self-help pages were not found to mention texts.",
+    "other_sources": [
+      {
+        "url": "https://nebraskajudicial.gov/administration/self-represented-litigant-resources/small-claims-court-defendants",
+        "title": "Small Claims Court Defendants | Nebraska Judicial Branch",
+        "publisher": "Nebraska Judicial Branch (Self-Represented Litigant Resources)",
+        "publisher_type": "court",
+        "case_type": "small claims",
+        "asks_for": [
+          "printed copies",
+          "photos/attachments",
+          "copies for the judge",
+          "copies for the other side"
+        ],
+        "quote": "Print out pictures taken with your phone, or the judge will have to keep your phone as evidence."
+      }
+    ],
+    "searches": [
+      "Nebraska courts self-help text messages evidence",
+      "site:supremecourt.nebraska.gov text messages screenshots evidence",
+      "Nebraska protection order hearing evidence text messages print copies self-represented",
+      "nebraskajudicial.gov self-help small claims hearing evidence text messages emails photos"
+    ]
+  },
+  {
+    "n": 29,
+    "state": "Nevada",
+    "found": true,
+    "source_url": "https://www.clarkcountynv.gov/government/departments/justice_courts/jurisdictions/henderson/divisions/small_claims/",
+    "source_title": "Small Claims",
+    "publisher": "Henderson Justice Court (Clark County, Nevada)",
+    "publisher_type": "court",
+    "case_type": "small claims",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "exhibit labels",
+      "photos/attachments"
+    ],
+    "quote": "Print and clearly label any pictures, emails, receipts, text messages, etc. that you feel necessary to prove your case.",
+    "notes": "No statewide Nevada court self-help page (nvcourts.gov) was found that mentions texts; the best court guidance is from local justice courts in Clark County. Henderson Justice Court says to bring three copies of any evidence on standard letter-size paper, and warns: 'Do NOT expect the judge to read text messages, view pictures, or watch videos from your cell phone.' The page does not say who the three copies are for. North Las Vegas Justice Court's information sheet (below) says the same and names the copies: one for you, one for the judge, one for the defendant. Local court only; other Nevada courts may differ.",
+    "other_sources": [
+      {
+        "url": "https://www.clarkcountynv.gov/assets/documents/government/departments/justice_courts/jurisdictions/north_las_vegas/civil/nlvjc-small-claims-packet-2025.pdf",
+        "title": "Information for Suing Someone in Small Claims",
+        "publisher": "North Las Vegas Justice Court",
+        "publisher_type": "court",
+        "case_type": "small claims",
+        "asks_for": [
+          "printed copies",
+          "copies for the judge",
+          "copies for the other side",
+          "exhibit labels"
+        ],
+        "quote": "Do not expect the judge to read messages from your cell phone."
+      }
+    ],
+    "searches": [
+      "Nevada courts self-help text messages evidence screenshots",
+      "site:nvcourts.gov text messages evidence hearing",
+      "civillawselfhelpcenter.org text messages evidence exhibits",
+      "familylawselfhelpcenter.org text messages evidence custody hearing exhibits",
+      "Nevada justice court small claims trial \"text messages\" print copies evidence self-help"
+    ]
+  },
+  {
+    "n": 30,
+    "state": "New Hampshire",
+    "found": true,
+    "source_url": "https://www.603legalaid.org/self-help-articles/domestic-violence/protective-orders/",
+    "source_title": "Protective Orders",
+    "publisher": "603 Legal Aid",
+    "publisher_type": "legal aid",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "screenshots accepted"
+    ],
+    "quote": "Bring witnesses, photographs of your injuries, printed screenshots of phone messages, and medical and/or police reports if you have them.",
+    "notes": "Legal-aid page used because the court's own pages could not be read. 603 Legal Aid's protective order article (section 'Testifying at the Final Hearing') says to bring printed screenshots of phone messages and three copies of each of your documents to the hearing; it does not say who the copies are for, so no 'copies for the judge' or 'copies for the other side' tag. It also warns the abuser will probably be at the hearing and may ask you questions. Of 134 articles on 603legalaid.org scanned, this is the only one that names texts or screenshots as evidence. Uncertain: the court website (courts.nh.gov) refused every automated read again (HTTP 403 'Access Denied', including the old courts.state.nh.us address, which redirects there), so its self-help pages ('Getting Ready for Court', 'Representing Yourself in Court', the restraining-order pages, the Superior Court CaseLines electronic-exhibit tips) may say more and should be checked by hand in a normal browser. Uncertain: nhlegalaid.org could not be reached (its security certificate failed to verify), so it was not checked.",
+    "other_sources": [],
+    "searches": [
+      "New Hampshire courts self-help text messages evidence hearing",
+      "site:courts.nh.gov text messages screenshots exhibits",
+      "nhlegalaid.org text messages evidence court hearing",
+      "courts.nh.gov self-help preparing for your hearing evidence photos emails texts protective order",
+      "\"New Hampshire\" legal aid protective order final hearing bring evidence \"text messages\" copies",
+      "site:nhlegalaid.org text messages",
+      "nhlegalaid.org representing yourself court hearing evidence exhibits copies photos emails",
+      "New Hampshire court protective order hearing evidence \"text messages\" self-help",
+      "nhlegalaid.org protective order hearing \"text messages\" OR \"screenshots\" evidence prepare"
+    ]
+  },
+  {
+    "n": 31,
+    "state": "New Jersey",
+    "found": true,
+    "source_url": "https://www.njcourts.gov/node/242421",
+    "source_title": "Lawsuits $5,000 or less (Small Claims) | NJ Courts",
+    "publisher": "New Jersey Judiciary",
+    "publisher_type": "court",
+    "case_type": "small claims",
+    "checked": "2026-11-30",
+    "asks_for": [],
+    "quote": "The court cannot use text messages or emails on your mobile phone.",
+    "notes": "The court's small claims page says it cannot use texts or emails on your phone; instead you submit your documents ahead of the trial through the court's Electronic Evidence Submission (or its JEDS document system, or by mail), or bring them to the trial. It also says to remove personal identifiers from copies you give the court and keep a copy for yourself. It does not say how texts should look. The court's restraining order guide (below) lists text messages and voicemail as evidence and says to contact the court before the hearing for instructions on providing photos, texts or video. The fullest advice is from Legal Services of New Jersey (below): for a screenshot of a text you must state the date and time, who sent and received it, how you know it came from that person, their phone number, and their name as listed in your phone; it also says courts expect three copies of evidence on the trial day.",
+    "other_sources": [
+      {
+        "url": "https://www.njcourts.gov/sites/default/files/forms/12751_prepare_dvtro_hearing.pdf",
+        "title": "Preparing for a Domestic Violence Final Restraining Order Hearing (CN 12751)",
+        "publisher": "New Jersey Judiciary, Family Practice Division",
+        "publisher_type": "court",
+        "case_type": "protective orders",
+        "asks_for": [
+          "photos/attachments"
+        ],
+        "quote": "threatening or harassing letters or text messages,"
+      },
+      {
+        "url": "https://proxy.lsnj.org/rcenter/GetPublicDocument/Sites/LAW/Documents/Publications/Looking Out/2025/Oct25.pdf",
+        "title": "How To Submit Evidence During a Final Restraining Order Hearing (Looking Out, October 2025)",
+        "publisher": "Legal Services of New Jersey",
+        "publisher_type": "legal aid",
+        "case_type": "protective orders",
+        "asks_for": [
+          "screenshots accepted",
+          "date",
+          "time",
+          "sender name",
+          "phone number",
+          "authenticate/testify who sent it",
+          "printed copies",
+          "in order",
+          "photos/attachments"
+        ],
+        "quote": "You must state their phone number, their name as it is listed in your phone, and previous contact with that person from that number."
+      }
+    ],
+    "searches": [
+      "site:njcourts.gov text messages evidence self-represented",
+      "New Jersey courts domestic violence restraining order hearing evidence text messages print copies",
+      "njcourts.gov small claims \"text messages or emails on your mobile phone\"",
+      "lsnjlaw.org final restraining order hearing electronic evidence text messages thumb drive three copies"
+    ]
+  },
+  {
+    "n": 32,
+    "state": "New Mexico",
+    "found": true,
+    "source_url": "https://domesticviolence.nmcourts.gov/court-process-orders-of-protection/",
+    "source_title": "Court Process - Orders of Protection",
+    "publisher": "New Mexico Judicial Branch (Domestic Violence site, nmcourts.gov)",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "bring the phone",
+      "photos/attachments"
+    ],
+    "quote": "A judge may need to see your cell phone during the court hearing if your cell phone contains messages, texts or photos",
+    "notes": "The court's Order of Protection page lists, among things to bring to the hearing, 'cell phones with text messages, voice mail messages, or photos', and says a judge may need to see the phone itself. Striking: it warns that many courts do not allow cell phones into the court building, so you should ask your local District Court ahead of time for special permission to bring it. It does not mention screenshots, printed copies or copies for the other side. Earlier near-misses (kept for reference): the Second Judicial District's 'Appearing in Court (In-Person)' tip sheet gives general exhibit advice (the original for the court, a copy for you, a copy for the other side) without naming texts. Uncertain: a New Mexico domestic violence coalition brochure found in search (not a court or legal-aid page) says to screenshot texts and file evidence two business days before the hearing with a copy to the respondent; that rule was not found on a court page.",
+    "other_sources": [],
+    "searches": [
+      "New Mexico courts self-help text messages evidence hearing",
+      "site:nmcourts.gov text messages screenshots evidence",
+      "New Mexico Legal Aid text messages evidence court hearing self-represented",
+      "New Mexico magistrate court small claims trial evidence text messages print copies",
+      "lawhelpnewmexico.org text messages evidence OR newmexicolegalaid.org \"text messages\" evidence",
+      "selfrepresentation.nmcourts.gov preparing for hearing exhibits evidence photos texts emails",
+      "New Mexico court self-help \"text messages\" evidence hearing order of protection"
+    ]
+  },
+  {
+    "n": 33,
+    "state": "New York",
+    "found": true,
+    "source_url": "https://www.lawhelpny.org/resource/your-guide-to-small-claims-in-city-town-and-village-courts",
+    "source_title": "A guide to Small Claims Court",
+    "publisher": "New York State Unified Court System (resource hosted on LawHelpNY)",
+    "publisher_type": "court",
+    "case_type": "small claims",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies"
+    ],
+    "quote": "Bring original documents like receipts, contracts, photos, emails, or text messages that support your case.",
+    "notes": "Only a one-line mention of texts in a list of evidence, followed by 'Bring two extra copies of each.' The page is on LawHelpNY (the state's main legal-aid site) but is labelled as a resource from the New York State Unified Court System, last reviewed March 20, 2025. It does not say who the extra copies are for, and does not mention phones or screenshots. Uncertain: the court's own website (nycourts.gov, including CourtHelp, the family offense and small claims pages) refused every automated read (HTTP 403), so pages there that may say more could not be checked. Searches also stopped early because the shared web-search limit ran out.",
+    "other_sources": [],
+    "searches": [
+      "site:nycourts.gov text messages evidence self-help",
+      "nycourts.gov courthelp family court order of protection hearing evidence text messages screenshots print",
+      "nycourts.gov small claims trial evidence \"text messages\" bring",
+      "lawhelpny.org text messages evidence court",
+      "\"text messages\" evidence representing yourself court hearing (limited to nycourts.gov, courts.state.ny.us, lawhelpny.org, lawny.org, nylag.org)",
+      "family court order of protection hearing evidence text messages print copies (not run: search limit reached)"
+    ]
+  },
+  {
+    "n": 34,
+    "state": "North Carolina",
+    "found": true,
+    "source_url": "https://www.nccourts.gov/help-topics/going-to-court",
+    "source_title": "Going to Court Basic Information | North Carolina Judicial Branch",
+    "publisher": "North Carolina Judicial Branch",
+    "publisher_type": "court",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the judge",
+      "copies for the other side",
+      "authenticate/testify who sent it",
+      "photos/attachments"
+    ],
+    "quote": "Print out any evidence that is on your phone, such as pictures, text messages, or emails.",
+    "notes": "The court's general 'Going to Court' page says to print anything on your phone, including texts, and warns: 'The judge may or may not be able to view evidence that is on your phone.' It also says to check whether your county even allows cell phones in the courthouse. Copies come from its general advice: bring three copies of any documents (one for the judge, one for you, one for the other party); if you bring only one, the court may keep it. Says to tell the judge how you know the evidence is authentic, and that witnesses can testify it is authentic. Nothing about dates, times, labels or keeping originals. The protection order and small claims pages do not mention texts. Searches stopped early because the shared web-search limit ran out; pages were opened directly instead, and no legal-aid page was checked.",
+    "other_sources": [],
+    "searches": [
+      "(no web searches: shared search limit reached; opened nccourts.gov help-topic pages directly: domestic-violence, how-to-get-a-protection-order, small-claims, going-to-court)"
+    ]
+  },
+  {
+    "n": 35,
+    "state": "North Dakota",
+    "found": true,
+    "source_url": "https://www.ndcourts.gov/Media/Default/legal-resources/legal-self-help/small-claims/Preparing for Small Claims Hearing.pdf",
+    "source_title": "Preparing For Your Small Claims Court Hearing",
+    "publisher": "North Dakota Court System (Legal Self Help Center)",
+    "publisher_type": "court",
+    "case_type": "small claims",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the judge",
+      "copies for the other side",
+      "exhibit labels",
+      "authenticate/testify who sent it"
+    ],
+    "quote": "If you have exhibits on your cell phone or other electronic device, you must print out your exhibits.",
+    "notes": "Two-page court PDF (rev Aug 2024). Says plainly the judicial officer won't accept your cell phone or other electronic device, so texts must be printed. Lists 'Texts or emails' as example exhibits and says to group 'all printed text messages' together. The copies, labels and foundation tags come from general exhibit advice on the same page: bring at least 3 printed copies (you, the judicial officer, the opposing party, plus one per witness), letter each exhibit with party, letter and case number, and be ready to 'lay the foundation' with a witness who can say the exhibit is what you say it is. Its foundation example is a screenshot of a website, not of texts, so 'screenshots accepted' is not tagged. The court's custody evidentiary-hearing guide and its evidence research guide (read for this table) did not mention texts; the protection order instructions were not read.",
+    "other_sources": [],
+    "searches": [
+      "North Dakota courts self-help text messages evidence",
+      "site:ndcourts.gov text messages",
+      "North Dakota protection order hearing evidence screenshots text messages",
+      "site:ndcourts.gov \"text messages\" OR \"screenshots\" self help"
+    ]
+  },
+  {
+    "n": 36,
+    "state": "Ohio",
+    "found": true,
+    "source_url": "https://www.ohiolegalhelp.org/detail/evidence-phone",
+    "source_title": "How to use evidence from your phone",
+    "publisher": "Ohio Legal Help",
+    "publisher_type": "legal aid",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "sender name",
+      "phone number",
+      "date",
+      "time",
+      "whole conversation",
+      "in order",
+      "screenshots accepted",
+      "printed copies",
+      "copies for the judge",
+      "copies for the other side",
+      "exhibit labels",
+      "authenticate/testify who sent it",
+      "keep originals",
+      "photos/attachments"
+    ],
+    "quote": "The sender's identity, number and contact information, and the time and date the message was sent.",
+    "notes": "The most detailed page found for Ohio, from the statewide legal-aid self-help site (funded in part by a federal violence-against-women grant, so it leans toward abuse cases). Says you can't just show the judge your phone: prepare evidence before court, take screenshots or photos (photographing the screen with another device, since some apps tell the sender about screenshots), show whole conversations, put items oldest to newest, print clearly, label files under court rules, and bring at least 3 copies (court, other side, yourself). Warns many courts don't allow phones and courtroom recording is generally banned, the court usually keeps your copies, and you must be ready to testify that your evidence is real. 'Keep originals' here means storing the evidence where you can reach it but the other person cannot. No page on the Supreme Court of Ohio's own site was found that names texts; its statewide protection order forms only say to bring evidence and documentation (Uncertain: forms seen in search results, not opened). Ohio has no single statewide court self-help centre, so a county court page is listed below. That Franklin County (Columbus) guide warns a phone holding unprinted texts or voicemails will be kept as evidence, asks people to move photos and videos off the phone onto a USB flash drive, to bring the original plus 3 copies, to date each item and to order evidence by date 'most recently first' (the opposite order to Ohio Legal Help).",
+    "other_sources": [
+      {
+        "url": "https://drj.fccourts.org/files/assets/courtofpleas/v/1/court-services/documents/resource-guide-updated-6-26-25.pdf",
+        "title": "Family Protection Center Resource Guide",
+        "publisher": "Franklin County Court of Common Pleas, Domestic Relations and Juvenile Branch (Family Protection Center)",
+        "publisher_type": "court",
+        "case_type": "protective orders",
+        "asks_for": [
+          "printed copies",
+          "date",
+          "in order",
+          "photos/attachments"
+        ],
+        "quote": "Please note voicemails and/or text messages must be copied or your device will be kept and marked as evidence!"
+      }
+    ],
+    "searches": [
+      "Ohio courts self-help text messages evidence hearing",
+      "ohiolegalhelp.org text messages evidence screenshots",
+      "site:supremecourt.ohio.gov self-represented \"text messages\" exhibits hearing",
+      "Ohio domestic relations court self-help center protection order hearing bring text messages printed copies"
+    ]
+  },
+  {
+    "n": 37,
+    "state": "Oklahoma",
+    "found": false,
+    "source_url": "https://legalaidok.org/protective-order-oklahoma/",
+    "source_title": "",
+    "publisher": "",
+    "publisher_type": "",
+    "case_type": "",
+    "checked": "2026-11-30",
+    "asks_for": [],
+    "quote": "",
+    "notes": "No Oklahoma court self-help page or statewide legal-aid page was found that names text messages, screenshots or phones as evidence. Best near miss (linked above): Legal Aid Services of Oklahoma's 'Do I Need a Lawyer for a Protective Order in Oklahoma?', which says to bring your notes, dates, and any photos or messages, but never says texts, phones or screenshots, so it does not count. Uncertain: Oklahoma's statewide legal-information site, oklaw.org (run by Legal Aid Services of Oklahoma), still refuses automated reading (403 error) on a second try, so its protective-order pages could not be checked. Searches of the court site (oscn.net) found only forms and statutes, and searches for Tulsa and Oklahoma County court self-help found nothing on texts. Other near misses: a state Department of Human Services protective-order page and a District Attorneys Council emergency protective order guide say to bring photographs and recordings but do not name texts; a DHS child support hearing page on exhibits is an agency hearing, not court; the Oklahoma Bar Journal (Sept 2024, 'Texting for the Win') covers laying a foundation for texts but is written for lawyers; the Oklahoma Bar's small claims brochure link is broken (404). Searches tried: Oklahoma courts self-help text messages evidence protective order hearing; legalaidok.org OR oklaw.org text messages evidence screenshots court; site:legalaidok.org \"text messages\"; site:oscn.net self-help evidence hearing \"text messages\" OR screenshots; oklaw.org protective order hearing what to bring evidence; Oklahoma small claims court guide evidence text messages bring copies; site:oklaw.org evidence hearing; Oklahoma protective order hearing evidence \"text messages\" self-help court; Oklahoma self-help small claims OR protective order \"text messages\" evidence bring copies (court and legal aid domains); Oklahoma district court self-represented litigant guide hearing exhibits \"text messages\" OR screenshots; \"Tulsa County\" OR \"Oklahoma County\" protective order hearing what to bring \"text messages\" OR screenshots; legalaidok.org site search for 'text messages' (no results).",
+    "other_sources": [],
+    "searches": [
+      "Oklahoma courts self-help text messages evidence protective order hearing",
+      "legalaidok.org OR oklaw.org text messages evidence screenshots court",
+      "site:legalaidok.org \"text messages\"",
+      "site:oscn.net self-help evidence hearing \"text messages\" OR screenshots",
+      "oklaw.org protective order hearing what to bring evidence",
+      "Oklahoma small claims court guide evidence text messages bring copies",
+      "site:oklaw.org evidence hearing",
+      "Oklahoma protective order hearing evidence \"text messages\" self-help court",
+      "Oklahoma self-help small claims OR protective order \"text messages\" evidence bring copies (allowed: oscn.net, oklahoma.gov, legalaidok.org, oklaw.org, okbar.org, tulsacounty.org, oklahomacounty.org)",
+      "Oklahoma district court self-represented litigant guide hearing exhibits \"text messages\" OR screenshots",
+      "\"Tulsa County\" OR \"Oklahoma County\" protective order hearing what to bring \"text messages\" OR screenshots",
+      "legalaidok.org site search: text messages"
+    ]
+  },
+  {
+    "n": 38,
+    "state": "Oregon",
+    "found": true,
+    "source_url": "https://www.courts.oregon.gov/courts/union/go/Documents/UNI-Trial_Preparation_Checklist-Printable.pdf",
+    "source_title": "Trial Preparation Checklist",
+    "publisher": "Oregon Judicial Department (Union and Wallowa County Circuit Court)",
+    "publisher_type": "court",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "exhibit labels"
+    ],
+    "quote": "Print out all exhibits (avoid using your phone for evidence).",
+    "notes": "A one-page checklist from one local circuit court (Union/Wallowa, dated 04/2026) on the state court website. Names 'emails, texts, social media messages' among common evidence, says to print all exhibits rather than use your phone, number them in the bottom right corner (1, 2, 3 for the petitioner; 101, 102 for the respondent), and make 3 copies of the exhibit list and every exhibit plus the original; it does not say who each copy is for. Both tags come from general exhibit advice on a page that names texts. The statewide restraining order 'Next Steps' instructions only mention photos of injuries, not texts. Another county (Columbia) says exhibits for remote hearings must reach the court at least 2 court days ahead, by mail, in person or through the state e-filing system, and that a judge may not look at exhibits not given to every party. The statewide legal-aid site says more and is listed below: don't bring evidence on your phone, originals go to the judge and a copy to the other person, and for phone or video hearings most counties want the evidence at the courthouse several days ahead.",
+    "other_sources": [
+      {
+        "url": "https://oregonlawhelp.org/node/444",
+        "title": "How to Prepare for a Court Hearing or Trial",
+        "publisher": "Oregon Law Help (footer credits the Oregon State Bar)",
+        "publisher_type": "legal aid",
+        "case_type": "general/all cases",
+        "asks_for": [
+          "printed copies",
+          "screenshots accepted",
+          "exhibit labels",
+          "copies for the judge",
+          "copies for the other side",
+          "photos/attachments"
+        ],
+        "quote": "All exhibits, including photos and screenshots of text messages, must be printed out."
+      }
+    ],
+    "searches": [
+      "site:courts.oregon.gov \"text messages\" exhibits self-represented hearing",
+      "Oregon courts restraining order hearing evidence screenshots text messages printed"
+    ]
+  },
+  {
+    "n": 39,
+    "state": "Pennsylvania",
+    "found": true,
+    "source_url": "https://www.pacourts.us/Storage/media/pdfs/20250828/194827-10-steps-for-presenting-evidence-in-court(002).pdf",
+    "source_title": "10 Steps for Presenting Evidence in Court",
+    "publisher": "Unified Judicial System of Pennsylvania (hosting a National Council of Juvenile and Family Court Judges guide)",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "phone number",
+      "printed copies",
+      "screenshots accepted",
+      "copies for the other side",
+      "copies for the judge",
+      "exhibit labels",
+      "authenticate/testify who sent it",
+      "photos/attachments"
+    ],
+    "quote": "You should decide ahead of time whether to print the text messages, photograph them, or transcribe them (type or write exactly what they say).",
+    "notes": "A national guide for people without a lawyer (written for the National Council of Juvenile and Family Court Judges, aimed at domestic abuse and custody cases), posted as a PDF on the Pennsylvania courts' own website in Aug 2025. It has a step-by-step script for a text message exhibit: have the clerk mark it, show it to the other party and the judge, say whether you sent or received it, name both phone numbers, explain how you printed, photographed or transcribed it, and say it is a complete and accurate copy. Says you will not be able to show texts on your phone. Suggests three copies: one for the other party, one to go into evidence, one for you. Voicemails and videos go on a memory stick or CD given to the other side ahead of time. Uncertain: the PDF was found by search; the courts' 'Representing Yourself' page does not link to it, and no other pacourts.us page naming texts was found. Not a Pennsylvania-specific rule. Pennsylvania's statewide legal-aid site (palawhelp.org) did not turn up in searches for texts.",
+    "other_sources": [],
+    "searches": [
+      "site:pacourts.us \"text messages\" self-represented evidence",
+      "pacourts.us \"10 Steps for Presenting Evidence in Court\" self-represented litigants",
+      "palawhelp.org text messages evidence court hearing screenshots"
+    ]
+  },
+  {
+    "n": 40,
+    "state": "Rhode Island",
+    "found": false,
+    "source_url": "https://www.courts.ri.gov/Public-Resources/Pages/Your-Day-in-Court.aspx",
+    "source_title": "",
+    "publisher": "",
+    "publisher_type": "",
+    "case_type": "",
+    "checked": "2026-11-30",
+    "asks_for": [],
+    "quote": "",
+    "notes": "No Rhode Island court self-help page or statewide legal-aid page was found that names text messages, screenshots or phones as evidence. Near miss (linked above): the Judiciary's 'Your Day in Court' page and brochure, which only say cell phone use is strictly prohibited in courtrooms and phone cameras are banned in the courthouse; nothing on bringing texts as evidence. Re-checked on a second pass: the Judiciary's domestic violence victim information sheet (Nov 2017) says stalking incidents should be documented as evidence but does not name texts; the District Court's small claims complaint instructions only say to gather evidence, witnesses, and plan what you are going to say. Rhode Island Legal Services' self-help site, Help RI Law (helprilaw.org), has no page on court evidence (its 'Courts' page only links to directions and the jury handbook). Searches of the court site for texts only found court opinions and court rules. Uncertain: search summaries say the state's landlord-tenant handbook (housing.ri.gov, a state housing office, not a court or legal aid) lists text messages as evidence for restraining orders in housing disputes, but the file refused automated reading (403), so this was not confirmed. Searches tried: Rhode Island courts self-help text messages evidence hearing; site:courts.ri.gov \"text messages\" OR screenshots exhibits; Rhode Island family court protective order hearing bring evidence text messages copies self-represented; Rhode Island Legal Services self-help evidence court hearing text messages; site:rils.org evidence hearing \"text messages\" OR screenshots OR photos; Rhode Island protective order OR small claims hearing evidence \"text messages\" OR screenshots self-help (court, legal aid and state domains); courts.ri.gov domestic abuse protective order instructions hearing bring evidence photos messages.",
+    "other_sources": [],
+    "searches": [
+      "Rhode Island courts self-help text messages evidence hearing",
+      "site:courts.ri.gov \"text messages\" OR screenshots exhibits",
+      "Rhode Island family court protective order hearing bring evidence text messages copies self-represented",
+      "Rhode Island Legal Services self-help evidence court hearing text messages",
+      "site:rils.org evidence hearing \"text messages\" OR screenshots OR photos",
+      "Rhode Island protective order OR small claims hearing evidence \"text messages\" OR screenshots self-help (allowed: courts.ri.gov, rils.org, helprilaw.org, riag.ri.gov, ri.gov)",
+      "courts.ri.gov domestic abuse protective order instructions hearing bring evidence photos messages (allowed: courts.ri.gov)"
+    ]
+  },
+  {
+    "n": 41,
+    "state": "South Carolina",
+    "found": true,
+    "source_url": "https://www.sccourts.org/media/je1os1yc/orderofprotectionmanual.pdf",
+    "source_title": "Order of Protection manual (untitled PDF, orderofprotectionmanual.pdf)",
+    "publisher": "South Carolina Legal Services (manual posted on the South Carolina Judicial Branch website)",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "keep originals",
+      "bring the phone",
+      "photos/attachments"
+    ],
+    "quote": "text messages (you should record any voicemails onto a separate tape and bring the tape player to court; keep the original messages on your phone)",
+    "notes": "An order of protection manual on the Judicial Branch's own site; its first page says it was produced by South Carolina Legal Services, and the file dates from 2012 (updated 2015), so it is old (it talks about tape players). Its 'What to bring' list names any threatening voicemails or text messages, says to keep the original messages on your phone, and says that if you bring your phone into the courthouse as evidence you should tell the security officer (otherwise you may have to leave it in the car). The quote starts partway through that list item. It also says to bring at least 2 copies of pictures of injuries, but not of texts. Nothing on printing texts or proving who sent them. South Carolina Legal Services' current Domestic Violence Handbook (uploaded May 2025, listed below) repeats the same advice and adds that you should bring physical copies of any photos, records, reports or documents. The University of South Carolina law school's Domestic Violence Clinic guide (listed below) says more: print screenshots of texts, bring 3 printed copies of any message, and warns that otherwise the court must take your phone for at least 30 days to look at evidence on it. Uncertain: that 30-day warning is the clinic's statement, not a court rule we could find. No other sccourts.org self-help page naming texts was found.",
+    "other_sources": [
+      {
+        "url": "https://sclegal.org/wp-content/uploads/2025/05/Domestic-Violence-Handbook.pdf",
+        "title": "Domestic Violence Handbook",
+        "publisher": "South Carolina Legal Services",
+        "publisher_type": "legal aid",
+        "case_type": "protective orders",
+        "asks_for": [
+          "keep originals",
+          "bring the phone",
+          "printed copies",
+          "photos/attachments"
+        ],
+        "quote": "text messages (you should record any voicemails onto a separate tape and bring the tape player to court; keep the original messages on your phone);"
+      },
+      {
+        "url": "https://sc.edu/study/colleges_schools/law/clinics/domestic_violence/_resources/ro_plaintiff.php",
+        "title": "A Plaintiff’s Guide to Restraining Orders",
+        "publisher": "University of South Carolina Joseph F. Rice School of Law, Domestic Violence Clinic",
+        "publisher_type": "legal aid",
+        "case_type": "protective orders",
+        "asks_for": [
+          "printed copies",
+          "screenshots accepted",
+          "copies for the judge",
+          "photos/attachments"
+        ],
+        "quote": "Otherwise, to review any evidence stored on your phone, the court must take your phone away from you for at least 30 days."
+      }
+    ],
+    "searches": [
+      "South Carolina courts self-help text messages evidence hearing",
+      "site:sccourts.org \"text messages\" OR screenshots self-represented",
+      "sclegal.org eviction hearing evidence \"text messages\" landlord",
+      "South Carolina magistrate court small claims self-represented what to bring evidence text messages printed",
+      "lawhelp.org/sc protective order hearing evidence text messages screenshots",
+      "scaccesstojustice.org self-help court hearing evidence text messages",
+      "South Carolina self-help hearing evidence \"text messages\" OR screenshots order of protection magistrate (allowed: sccourts.org, sclegal.org, lawhelp.org, scaccesstojustice.org, scdvlegalhelp.org)"
+    ]
+  },
+  {
+    "n": 42,
+    "state": "South Dakota",
+    "found": true,
+    "source_url": "https://ujs.sd.gov/files/a-guide-for-representing-yourself",
+    "source_title": "Guide to Representing Yourself in South Dakota Courts",
+    "publisher": "South Dakota Unified Judicial System",
+    "publisher_type": "court",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "photos/attachments"
+    ],
+    "quote": "Evidence could include documents like receipts, bills, text messages or photos that you could bring to court with you.",
+    "notes": "Only a one-line mention of texts in a list of evidence types, in the court system's general guide (PDF). The copies tag comes from the next line of general advice: bring the original documents and have at least two copies available; it does not say who the copies are for. The same guide says to turn off your cell phone before entering the courtroom. The statewide protection order packet (June 2026, listed below) likewise just lists text messages, phone logs, email messages and pictures as documentation to bring to the hearing. Neither says anything about screenshots, dates, showing the phone or proving who sent a text.",
+    "other_sources": [
+      {
+        "url": "https://ujs.sd.gov/media/w3hndfmo/domestic-protection-order-print-all-packet_06_2026.pdf",
+        "title": "South Dakota Protection Order from Acts of Domestic Abuse, Acts of Stalking or Physical Injury, and Acts of Vulnerable Adult Abuse",
+        "publisher": "South Dakota Unified Judicial System",
+        "publisher_type": "court",
+        "case_type": "protective orders",
+        "asks_for": [
+          "photos/attachments"
+        ],
+        "quote": "any documentation such as pictures, phone logs, email messages, text messages, etc."
+      }
+    ],
+    "searches": [
+      "site:ujs.sd.gov text messages evidence self-help",
+      "South Dakota protection order hearing evidence text messages screenshots bring copies"
+    ]
+  },
+  {
+    "n": 43,
+    "state": "Tennessee",
+    "found": true,
+    "source_url": "https://las.org/wp-content/uploads/2022/05/How-to-tesify-in-court.pdf",
+    "source_title": "How to Testify in Court",
+    "publisher": "Legal Aid Society of Middle Tennessee and the Cumberlands",
+    "publisher_type": "legal aid",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "screenshots accepted",
+      "photos/attachments"
+    ],
+    "quote": "If there is evidence on your phone that you could not print, let the judge know when your case is called.",
+    "notes": "A two-page handout for anyone testifying in court (revised 26 May 2022), from a regional legal aid office covering Middle Tennessee, not a statewide site. Under 'What should you bring to court?' it lists evidence on your phone such as photos, screenshots of messages and emails, then says to print all the evidence you have and bring it to court. Striking: it also says 'Do not bring in a cell phone', and if there is evidence on your phone you could not print, tell the judge when your case is called. Nothing on dates, both sides or proving who sent messages. Uncertain: the handout's heading is a picture, so the title here comes from its file name. The same legal aid's older order-of-protection handout (2016, listed below) names texts directly. The state court site (tncourts.gov) now shows a 'validate your browser' check to automated reading, so its 'Guidelines and Helpful Information for People with a Case in General Sessions Court' (May 2013) still could not be read; search summaries say it tells people to show the other side all their proof (exhibits) before the trial, but whether it names texts is unconfirmed. Court-site search results on texts were appeal opinions and a 2023 judicial conference handout for judges. No statewide legal-aid self-help page naming texts was found (help4tn.org, helpstartshere.org).",
+    "other_sources": [
+      {
+        "url": "https://las.org/wp-content/uploads/2016/10/OP_Clarksville_web4-16.pdf",
+        "title": "Here's how to get an Order of Protection in Cheatham, Dickson, Houston, Humphreys, Montgomery, Robertson and Stewart counties",
+        "publisher": "Legal Aid Society of Middle Tennessee and the Cumberlands",
+        "publisher_type": "legal aid",
+        "case_type": "protective orders",
+        "asks_for": [
+          "photos/attachments"
+        ],
+        "quote": "Be sure to bring pictures, texts, phone messages, e-mails or comments from internet sites."
+      }
+    ],
+    "searches": [
+      "Tennessee courts self-help text messages evidence order of protection hearing",
+      "site:tncourts.gov \"text messages\" self-help evidence hearing",
+      "helpfortn.org text messages evidence court screenshots",
+      "Tennessee self-help center order of protection \"what to bring\" hearing evidence text messages photos",
+      "helpfortn order of protection hearing bring texts emails pictures proof (limited to TN court and legal aid domains)",
+      "\"Guidelines and Helpful Information for People with a Case in General Sessions Court\" text messages",
+      "Tennessee legal aid self-help \"text messages\" evidence court hearing tips",
+      "help4tn.org order of protection hearing evidence text messages",
+      "tncourts.gov site search: text messages",
+      "Tennessee preparing for court hearing evidence \"text messages\" OR screenshots self-represented (allowed: tncourts.gov, help4tn.org, helpstartshere.org, las.org, westtnlegal.org, laet.org, tals.org, ls-tn.org)",
+      "\"text messages\" OR screenshots court evidence order of protection Tennessee guide (allowed: helpstartshere.org, help4tn.org, westtnlegal.org, laet.org, tals.org, tncoalition.org)"
+    ]
+  },
+  {
+    "n": 44,
+    "state": "Texas",
+    "found": true,
+    "source_url": "https://texaslawhelp.org/article/gathering-and-presenting-evidence",
+    "source_title": "Gathering and Presenting Evidence",
+    "publisher": "TexasLawHelp.org (Texas Legal Services Center)",
+    "publisher_type": "legal aid",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "screenshots accepted",
+      "printed copies",
+      "exhibit labels",
+      "authenticate/testify who sent it",
+      "copies for the judge"
+    ],
+    "quote": "take screen shots of the exchange you want to use as evidence and print those photographs. Label each separate exchange as an Exhibit.",
+    "notes": "The most detailed page found in this batch. Tells people to screenshot texts, emails or social media messages, print them, label each exchange as an exhibit, and be ready to authenticate them by testimony without help from the judge. Gives a word-for-word sample script, including saying the text came from the person's phone number and that you know how they write. Lists 'no proper authentication' as a common objection. The 'give a copy to the judge' tag comes from general exhibit advice for a trial without a jury on the same page. Warns that courts have different local rules for marking exhibits and some require exchanging exhibit lists days before trial. The state court website (txcourts.gov) has no self-help page on texts; Texas courts point self-represented people to TexasLawHelp. A county justice court self-help page (Williamson County, Precinct Four) that search results said mentions screenshots has moved and could not be read.",
+    "other_sources": [],
+    "searches": [
+      "texaslawhelp.org text messages evidence screenshots court hearing",
+      "site:txcourts.gov self-represented text messages evidence exhibits"
+    ]
+  },
+  {
+    "n": 45,
+    "state": "Utah",
+    "found": true,
+    "source_url": "https://www.utcourts.gov/en/self-help/legal-help/procedures/pro-se.html",
+    "source_title": "Going to Court",
+    "publisher": "Utah State Courts (Self-Help Center)",
+    "publisher_type": "court",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the judge",
+      "copies for the other side",
+      "photos/attachments",
+      "authenticate/testify who sent it"
+    ],
+    "quote": "Print the pictures, emails, messages or other proof. Make 4 copies.",
+    "notes": "Under the heading 'Do you have have evidence on your phone?' (typo on the page), says to print messages, emails and pictures and make 4 copies; videos go on 4 USB drives. Warns that if you cannot print or get a USB drive, the judge might not accept them, and if the judge does, be ready to show your phone to the other party before the judge. The 4 copies are one each for you, the judge, the witness and the other party (general advice on the same page). Says you must explain where evidence came from and why it is trustworthy, and if it came from someone else, that person must testify (general advice, not specific to texts). For remote hearings, contact the court to ask how to submit evidence. Says 'messages' rather than 'text messages'. Protective-order and small-claims cases have no disclosure requirement; other cases must share evidence with the other side by deadlines or risk not being able to use it.",
+    "other_sources": [],
+    "searches": [
+      "site:utcourts.gov self-help text messages evidence exhibits"
+    ]
+  },
+  {
+    "n": 46,
+    "state": "Vermont",
+    "found": true,
+    "source_url": "https://www.vtcourts.gov/self-help/going-to-court",
+    "source_title": "Going to Court",
+    "publisher": "Vermont Judiciary (Self-Help)",
+    "publisher_type": "court",
+    "case_type": "general/all cases",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the judge",
+      "copies for the other side",
+      "photos/attachments"
+    ],
+    "quote": "Copies of emails and texts",
+    "notes": "Only a one-line mention: 'Copies of emails and texts' is one item in a list of example exhibits, next to photos and videos. The copy tags come from general exhibit advice on the same page: get copies of exhibits to the court and the other party so they are received several days before the hearing (by email, mail or hand delivery), and bring at least three copies to the courthouse. Warns not to assume the judge has read exhibits you filed. Audio, video and high-resolution images must be uploaded to the court's Vermont Digital Evidence Portal; document exhibits may not go there. Phones are allowed at the hearing on silent. Nothing on showing dates, times, sender, or proving who sent texts. The court's relief-from-abuse hearing guide says nothing about evidence.",
+    "other_sources": [],
+    "searches": [
+      "site:vermontjudiciary.org text messages evidence relief from abuse hearing",
+      "vtlawhelp.org text messages evidence court hearing screenshots",
+      "vtcourts.gov exhibits self-represented \"text messages\" OR \"screenshots\" OR \"photos\" hearing how to submit"
+    ]
+  },
+  {
+    "n": 47,
+    "state": "Virginia",
+    "found": true,
+    "source_url": "https://www.virginialawhelp.org/node/804",
+    "source_title": "Protective Orders in Virginia: What They Are and How to Get One",
+    "publisher": "VirginiaLawHelp.org (statewide legal aid site, formerly valegalaid.org)",
+    "publisher_type": "legal aid",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "photos/attachments"
+    ],
+    "quote": "Useful evidence includes photos of injuries, threatening texts or messages, police reports, and witness information.",
+    "notes": "Only a brief mention: lists threatening texts or messages as useful evidence, and says to show the judge evidence such as threatening text messages at the preliminary protective order hearing. Says 'Bring whatever you have. You do not need to have everything.' Nothing on format, copies, or proving who sent texts. The Virginia court self-help site (selfhelp.vacourts.gov) Protective Orders page and the court's Small Claims Court Procedures guide say nothing about texts. Search results pointed to court-published protective-order filing sheets on vacourts.gov saying phones are barred from courtrooms unless needed as evidence such as pictures, voice mail or text messages, but those PDFs now return 'not found', so this could not be confirmed. Uncertain: which organisation runs VirginiaLawHelp.org was not checked.",
+    "other_sources": [],
+    "searches": [
+      "site:vacourts.gov self-help text messages evidence protective order hearing",
+      "valegalaid.org text messages evidence court screenshots",
+      "selfhelp.vacourts.gov evidence \"what to bring\" court hearing small claims general district court self-represented",
+      "valegalaid protective order hearing evidence texts emails photos bring court (limited to valegalaid.org, vacourts.gov)",
+      "virginialawhelp.org text messages evidence court hearing"
+    ]
+  },
+  {
+    "n": 48,
+    "state": "Washington",
+    "found": true,
+    "source_url": "https://www.washingtonlawhelp.org/en/prove-your-protection-order-or-family-law-case",
+    "source_title": "Prove your protection order or family law case",
+    "publisher": "WashingtonLawHelp.org (Northwest Justice Project)",
+    "publisher_type": "legal aid",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "screenshots accepted",
+      "date",
+      "time",
+      "sender name",
+      "photos/attachments",
+      "copies for the other side",
+      "copies for the judge"
+    ],
+    "quote": "Your screen shots must show the date and time messages were sent or received and who sent them.",
+    "notes": "Covers protection order and family law cases. Says to give the court screenshots of only the texts that support your claim, not all of them, though you might have to show more if the other side asks for context. Screenshots must show the date and time and who sent them. Photos go attached to a sworn statement saying who took them and when. Evidence must be filed with the court and served on the other party before the hearing; evidence shown to the judge for the first time at the hearing will probably lead to a postponement or be ignored (general advice on the same page, which is where the copy tags come from). Deadlines vary by county. Advises keeping all communication with the other party in writing (text or email) or in a co-parenting app, and warns against secretly recording conversations. The text-message advice sits in a collapsed section of the page; it was read in the site's own print version. No Washington court self-help page naming texts was confirmed: the court's protection-order tip sheet is written for judges and only says the rules of evidence need not be applied, and the court brochure link returned an error. Searches stopped early because the shared search budget ran out.",
+    "other_sources": [],
+    "searches": [
+      "site:courts.wa.gov text messages screenshots evidence protection order hearing",
+      "washingtonlawhelp.org text messages evidence screenshots hearing",
+      "courts.wa.gov protection order petition \"text messages\" attach evidence instructions brochure (not run: search budget used up)"
+    ]
+  },
+  {
+    "n": 49,
+    "state": "West Virginia",
+    "found": true,
+    "source_url": "https://www.courtswv.gov/sites/default/pubfilesmnt/2026-04/DV_Brochure_English_R.pdf",
+    "source_title": "Domestic Violence Protective Orders",
+    "publisher": "West Virginia Judiciary",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "photos/attachments"
+    ],
+    "quote": "Petitioners and respondents also should gather evidence like police or medical reports, text messages, or photographs, and bring any evidence to court.",
+    "notes": "Only a one-line mention in the court's domestic violence brochure (a PDF linked from the court's Domestic Violence and Family Courts pages): both sides should gather evidence such as text messages or photographs and bring it to court. Also says people without lawyers must present all their evidence themselves. Nothing on format, copies, or proving who sent texts. The court's Domestic Violence and Family Courts web pages themselves say nothing about evidence. The statewide legal aid site was not checked because the shared web search budget ran out; pages were found by browsing the court site.",
+    "other_sources": [],
+    "searches": [
+      "No web searches (shared search budget used up); browsed courtswv.gov home, Domestic Violence and Family Courts pages, and the linked brochure"
+    ]
+  },
+  {
+    "n": 50,
+    "state": "Wisconsin",
+    "found": true,
+    "source_url": "https://www.wicourts.gov/formdisplay/SC-6000V_instructions.pdf?formNumber=SC-6000V&formType=Instructions&formatId=2&language=en",
+    "source_title": "Basic Guide to Wisconsin Small Claims Actions",
+    "publisher": "Wisconsin Court System",
+    "publisher_type": "court",
+    "case_type": "small claims",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "in order",
+      "copies for the judge",
+      "copies for the other side"
+    ],
+    "quote": "Evidence on cell phones, computers or other electronic devices must be printed out or saved to a storage device to submit to the court.",
+    "notes": "One sentence in the court's small claims guide (a PDF linked from the self-help Small claims page): evidence on cell phones must be printed or saved to a storage device to submit to the court. It does not say 'text messages' by name. The order and copy tags come from general advice in the same paragraph: put documents in date order, and bring copies of all documents for the court and all other parties. Nothing on screenshots, showing dates or senders, or proving who sent messages. The court's restraining-order, self-representation and tips pages say nothing about texts; the restraining-order FAQ points to a video on presenting evidence by End Domestic Abuse Wisconsin, whose page text also says nothing about texts. Wisconsin's statewide legal aid site was not checked because the shared web search budget ran out.",
+    "other_sources": [],
+    "searches": [
+      "No web searches (shared search budget used up); browsed wicourts.gov self-help pages (index, restraining orders and FAQ, self-representation and tips, small claims) and the linked small claims guide"
+    ]
+  },
+  {
+    "n": 51,
+    "state": "Wyoming",
+    "found": true,
+    "source_url": "https://www.wyocourts.gov/app/uploads/2025/12/PO-DV-02-Instructions-for-Petition-for-Order-of-Protection-for-DV-05-25.pdf",
+    "source_title": "Instructions for Applying for a Domestic Violence Order of Protection in Wyoming (PO DV 02)",
+    "publisher": "Wyoming Judicial Branch",
+    "publisher_type": "court",
+    "case_type": "protective orders",
+    "checked": "2026-11-30",
+    "asks_for": [
+      "printed copies",
+      "copies for the judge",
+      "photos/attachments"
+    ],
+    "quote": "If you want to show the judge photographs or text messages, you will need to have them printed out on paper.",
+    "notes": "Clear and practical. Says evidence must be in a form the judge can keep and add to the court file, so texts and photos must be printed on paper, and adds that you will not be able to just hold your phone up for the judge to look at. Videos must be on a flash drive or similar device you can give the judge. Suggests showing the judge text messages or recordings of threats. Points people to their local domestic violence program for help getting evidence ready. Nothing on dates, senders, or proving who sent texts. The court's separate 'Tips for Court' page (general, does not mention texts) says to bring at least three copies of each document: one for you, the other party and the judge, and warns many courts do not allow cell phones in the courthouse. Linked from the court's Domestic Violence topic page. Uncertain: the matching stalking instructions (PO ST 02) were not opened.",
+    "other_sources": [],
+    "searches": [
+      "No web searches (shared search budget used up); browsed wyocourts.gov home, Legal Help by Topic, Tips for Court, Stalking and Domestic Violence pages, and the linked protection-order instructions"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "US Court Text-Message Evidence Self-Help Rules (50 States + DC)"
+authors:
+  - family-names: "Tom"
+    given-names: "Alan"
+    affiliation: "Kept Texts"
+date-released: "2026-11-30"
+url: "https://kepttexts.com/research/text-messages-as-evidence-by-state/"
+repository-code: "https://github.com/alanwtom/us-court-text-message-evidence-rules"
+license: "CC-BY-4.0"
+keywords:
+  - "us-courts"
+  - "text-messages"
+  - "legal-aid"
+  - "family-law"
+  - "small-claims"
+  - "open-data"
